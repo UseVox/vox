@@ -1,0 +1,12 @@
+*.snk
+*.pem
+*.key
+*.pfx
+.env*
+*.local
+node_modules/
+dist/
+obj/
+bin/
+out/
+.DS_Store

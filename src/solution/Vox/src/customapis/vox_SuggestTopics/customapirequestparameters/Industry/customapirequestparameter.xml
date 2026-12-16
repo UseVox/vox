@@ -1,0 +1,9 @@
+<customapirequestparameter uniquename="Industry">
+  <displayname default="Industry">
+    <label description="Industry" languagecode="1033" />
+  </displayname>
+  <iscustomizable>1</iscustomizable>
+  <isoptional>1</isoptional>
+  <name>Industry</name>
+  <type>10</type>
+</customapirequestparameter>

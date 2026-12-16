@@ -1,0 +1,46 @@
+{
+  "name": "Insurance",
+  "description": "Home, motor, health, travel and business insurers.",
+  "topics": [
+    {
+      "name": "Claims",
+      "description": "Making a claim, claim status, settlement.",
+      "lenses": "Service"
+    },
+    {
+      "name": "Renewals & prices",
+      "description": "Renewal quotes, premium increases.",
+      "lenses": "Sales,Marketing"
+    },
+    {
+      "name": "Policy changes",
+      "description": "Changing cover, details, vehicles or addresses.",
+      "lenses": "Service"
+    },
+    {
+      "name": "New quotes",
+      "description": "Getting a quote, buying a policy.",
+      "lenses": "Sales"
+    },
+    {
+      "name": "Payments & billing",
+      "description": "Instalments, failed payments, refunds.",
+      "lenses": "Service"
+    },
+    {
+      "name": "Documents",
+      "description": "Policy documents, proof of insurance.",
+      "lenses": "Service"
+    },
+    {
+      "name": "Cancellations",
+      "description": "Cancelling a policy, cooling off, fees.",
+      "lenses": "Sales"
+    },
+    {
+      "name": "Complaints about service",
+      "description": "Dissatisfaction with how a previous contact was handled.",
+      "lenses": "Service"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<optionset Name="vox_lens" localizedName="Vox Lens" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <OptionSetType>picklist</OptionSetType>
+  <IsGlobal>1</IsGlobal>
+  <IntroducedVersion>0.1.0.0</IntroducedVersion>
+  <IsCustomizable>1</IsCustomizable>
+  <displaynames>
+    <displayname description="Vox Lens" languagecode="1033" />
+  </displaynames>
+  <options>
+    <option value="586200000" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Service" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="586200001" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Sales" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="586200002" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Marketing" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="586200003" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Product" languagecode="1033" />
+      </labels>
+    </option>
+  </options>
+</optionset>

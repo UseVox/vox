@@ -1,0 +1,51 @@
+{
+  "name": "Retail & e-commerce",
+  "description": "Online and high-street retailers.",
+  "topics": [
+    {
+      "name": "Order status & tracking",
+      "description": "Where is my order, tracking, delivery estimates.",
+      "lenses": "Service"
+    },
+    {
+      "name": "Delivery problems",
+      "description": "Late, missing, damaged or wrong deliveries.",
+      "lenses": "Service,Product"
+    },
+    {
+      "name": "Returns & refunds",
+      "description": "Returning items, refund timing and amounts.",
+      "lenses": "Service"
+    },
+    {
+      "name": "Product questions",
+      "description": "Sizing, specifications, availability, stock.",
+      "lenses": "Sales,Product"
+    },
+    {
+      "name": "Product quality & faults",
+      "description": "Defective, poor quality or not as described.",
+      "lenses": "Product"
+    },
+    {
+      "name": "Payments & checkout",
+      "description": "Payment failures, promo codes, checkout errors.",
+      "lenses": "Service,Product"
+    },
+    {
+      "name": "Account & website",
+      "description": "Login, account details, website or app problems.",
+      "lenses": "Product"
+    },
+    {
+      "name": "Loyalty & promotions",
+      "description": "Points, vouchers, offers and discounts.",
+      "lenses": "Marketing"
+    },
+    {
+      "name": "Complaints about service",
+      "description": "Dissatisfaction with how a previous contact was handled.",
+      "lenses": "Service"
+    }
+  ]
+}

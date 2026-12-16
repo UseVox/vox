@@ -1,0 +1,51 @@
+{
+  "name": "Software & SaaS",
+  "description": "Business and consumer software subscriptions.",
+  "topics": [
+    {
+      "name": "Bugs & errors",
+      "description": "Something is broken or behaving unexpectedly.",
+      "lenses": "Product"
+    },
+    {
+      "name": "How-to & usage",
+      "description": "Questions about how to do something in the product.",
+      "lenses": "Service,Product"
+    },
+    {
+      "name": "Feature requests",
+      "description": "Requests for new capabilities or changes.",
+      "lenses": "Product"
+    },
+    {
+      "name": "Billing & subscriptions",
+      "description": "Invoices, plan changes, renewals, payment.",
+      "lenses": "Service,Sales"
+    },
+    {
+      "name": "Account & access",
+      "description": "Login, SSO, permissions, user management.",
+      "lenses": "Service"
+    },
+    {
+      "name": "Integrations & API",
+      "description": "Connecting to other systems, API issues.",
+      "lenses": "Product"
+    },
+    {
+      "name": "Performance & outages",
+      "description": "Slowness, downtime, incidents.",
+      "lenses": "Product"
+    },
+    {
+      "name": "Onboarding & setup",
+      "description": "Getting started, implementation, migration.",
+      "lenses": "Service,Sales"
+    },
+    {
+      "name": "Cancellation & churn",
+      "description": "Cancelling, downgrading, moving to a competitor.",
+      "lenses": "Sales,Marketing"
+    }
+  ]
+}

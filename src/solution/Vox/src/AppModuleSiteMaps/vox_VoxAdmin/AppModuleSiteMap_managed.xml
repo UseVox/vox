@@ -1,0 +1,123 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<AppModuleSiteMap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <SiteMapUniqueName>vox_VoxAdmin</SiteMapUniqueName>
+  <EnableCollapsibleGroups>False</EnableCollapsibleGroups>
+  <ShowHome>True</ShowHome>
+  <ShowPinned>True</ShowPinned>
+  <ShowRecents>True</ShowRecents>
+  <SiteMap IntroducedVersion="7.0.0.0">
+    <Area Id="vox_area0" ShowGroups="true" IntroducedVersion="7.0.0.0">
+      <Titles>
+        <Title LCID="1033" Title="Setup" />
+      </Titles>
+      <Group Id="vox_group0" IsProfile="false" IntroducedVersion="7.0.0.0">
+        <Titles>
+          <Title LCID="1033" Title="Setup" />
+        </Titles>
+        <SubArea Id="vox_vox_configuration" Entity="vox_configuration" IntroducedVersion="7.0.0.0">
+          <Titles>
+            <Title LCID="1033" Title="Configuration" />
+          </Titles>
+        </SubArea>
+        <SubArea Id="vox_vox_aimodel" Entity="vox_aimodel" IntroducedVersion="7.0.0.0">
+          <Titles>
+            <Title LCID="1033" Title="AI models" />
+          </Titles>
+        </SubArea>
+        <SubArea Id="vox_vox_channelsource" Entity="vox_channelsource" IntroducedVersion="7.0.0.0">
+          <Titles>
+            <Title LCID="1033" Title="Data sources" />
+          </Titles>
+        </SubArea>
+        <SubArea Id="vox_vox_dimension" Entity="vox_dimension" IntroducedVersion="7.0.0.0">
+          <Titles>
+            <Title LCID="1033" Title="Dimensions" />
+          </Titles>
+        </SubArea>
+        <SubArea Id="vox_vox_prompttemplate" Entity="vox_prompttemplate" IntroducedVersion="7.0.0.0">
+          <Titles>
+            <Title LCID="1033" Title="Prompt templates" />
+          </Titles>
+        </SubArea>
+        <SubArea Id="vox_vox_industrytemplate" Entity="vox_industrytemplate" IntroducedVersion="7.0.0.0">
+          <Titles>
+            <Title LCID="1033" Title="Industry templates" />
+          </Titles>
+        </SubArea>
+      </Group>
+    </Area>
+    <Area Id="vox_area1" ShowGroups="true" IntroducedVersion="7.0.0.0">
+      <Titles>
+        <Title LCID="1033" Title="Taxonomy" />
+      </Titles>
+      <Group Id="vox_group1" IsProfile="false" IntroducedVersion="7.0.0.0">
+        <Titles>
+          <Title LCID="1033" Title="Taxonomy" />
+        </Titles>
+        <SubArea Id="vox_vox_topic" Entity="vox_topic" IntroducedVersion="7.0.0.0">
+          <Titles>
+            <Title LCID="1033" Title="Topics" />
+          </Titles>
+        </SubArea>
+        <SubArea Id="vox_vox_topicproposal" Entity="vox_topicproposal" IntroducedVersion="7.0.0.0">
+          <Titles>
+            <Title LCID="1033" Title="Topic proposals" />
+          </Titles>
+        </SubArea>
+        <SubArea Id="vox_vox_tracker" Entity="vox_tracker" IntroducedVersion="7.0.0.0">
+          <Titles>
+            <Title LCID="1033" Title="Trackers" />
+          </Titles>
+        </SubArea>
+        <SubArea Id="vox_vox_alertrule" Entity="vox_alertrule" IntroducedVersion="7.0.0.0">
+          <Titles>
+            <Title LCID="1033" Title="Alert rules" />
+          </Titles>
+        </SubArea>
+      </Group>
+    </Area>
+    <Area Id="vox_area2" ShowGroups="true" IntroducedVersion="7.0.0.0">
+      <Titles>
+        <Title LCID="1033" Title="Insights" />
+      </Titles>
+      <Group Id="vox_group2" IsProfile="false" IntroducedVersion="7.0.0.0">
+        <Titles>
+          <Title LCID="1033" Title="Insights" />
+        </Titles>
+        <SubArea Id="vox_vox_conversationinsight" Entity="vox_conversationinsight" IntroducedVersion="7.0.0.0">
+          <Titles>
+            <Title LCID="1033" Title="Conversation insights" />
+          </Titles>
+        </SubArea>
+        <SubArea Id="vox_vox_issue" Entity="vox_issue" IntroducedVersion="7.0.0.0">
+          <Titles>
+            <Title LCID="1033" Title="Issues" />
+          </Titles>
+        </SubArea>
+        <SubArea Id="vox_vox_signal" Entity="vox_signal" IntroducedVersion="7.0.0.0">
+          <Titles>
+            <Title LCID="1033" Title="Signals" />
+          </Titles>
+        </SubArea>
+        <SubArea Id="vox_vox_insightcard" Entity="vox_insightcard" IntroducedVersion="7.0.0.0">
+          <Titles>
+            <Title LCID="1033" Title="Insight cards" />
+          </Titles>
+        </SubArea>
+        <SubArea Id="vox_vox_narrative" Entity="vox_narrative" IntroducedVersion="7.0.0.0">
+          <Titles>
+            <Title LCID="1033" Title="Narratives" />
+          </Titles>
+        </SubArea>
+        <SubArea Id="vox_vox_job" Entity="vox_job" IntroducedVersion="7.0.0.0">
+          <Titles>
+            <Title LCID="1033" Title="Jobs" />
+          </Titles>
+        </SubArea>
+      </Group>
+    </Area>
+  </SiteMap>
+  <LocalizedNames>
+    <LocalizedName description="Vox Admin" languagecode="1033" />
+  </LocalizedNames>
+</AppModuleSiteMap>

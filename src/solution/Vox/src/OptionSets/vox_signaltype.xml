@@ -1,0 +1,82 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<optionset Name="vox_signaltype" localizedName="Vox Signal Type" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <OptionSetType>picklist</OptionSetType>
+  <IsGlobal>1</IsGlobal>
+  <IntroducedVersion>0.1.0.0</IntroducedVersion>
+  <IsCustomizable>1</IsCustomizable>
+  <displaynames>
+    <displayname description="Vox Signal Type" languagecode="1033" />
+  </displaynames>
+  <options>
+    <option value="586200000" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Friction" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="586200001" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Product mention" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="586200002" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Feature request" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="586200003" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Bug" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="586200004" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Praise" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="586200005" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Objection" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="586200006" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Competitor mention" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="586200007" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Pricing concern" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="586200008" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Buying signal" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="586200009" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Churn risk" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="586200010" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Repeat contact" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="586200011" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Chasing" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="586200012" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Effort driver" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="586200013" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Compliment" languagecode="1033" />
+      </labels>
+    </option>
+  </options>
+</optionset>

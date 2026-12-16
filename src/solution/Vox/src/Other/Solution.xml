@@ -1,0 +1,290 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ImportExportXml version="9.2.26101.177" SolutionPackageVersion="9.2" languagecode="1033" generatedBy="CrmLive" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" OrganizationVersion="9.2.26101.177" OrganizationSchemaType="Full" CRMServerServiceabilityVersion="9.2.26104.00157">
+  <SolutionManifest>
+    <UniqueName>Vox</UniqueName>
+    <LocalizedNames>
+      <LocalizedName description="Vox" languagecode="1033" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="Vox core: conversational intelligence for Dynamics 365 (data model, processing, Code App, Foundry provider)." languagecode="1033" />
+    </Descriptions>
+    <Version>0.4.0.1</Version>
+    <Managed>2</Managed>
+    <Publisher>
+      <UniqueName>vox</UniqueName>
+      <LocalizedNames>
+        <LocalizedName description="Vox" languagecode="1033" />
+      </LocalizedNames>
+      <Descriptions>
+        <Description description="Vox — open-source conversational intelligence for Dynamics 365. https://usevox.io" languagecode="1033" />
+      </Descriptions>
+      <EMailAddress xsi:nil="true"></EMailAddress>
+      <SupportingWebsiteUrl>https://usevox.io</SupportingWebsiteUrl>
+      <CustomizationPrefix>vox</CustomizationPrefix>
+      <CustomizationOptionValuePrefix>58620</CustomizationOptionValuePrefix>
+      <Addresses>
+        <Address>
+          <AddressNumber>1</AddressNumber>
+          <AddressTypeCode>1</AddressTypeCode>
+          <City xsi:nil="true"></City>
+          <County xsi:nil="true"></County>
+          <Country xsi:nil="true"></Country>
+          <Fax xsi:nil="true"></Fax>
+          <FreightTermsCode xsi:nil="true"></FreightTermsCode>
+          <ImportSequenceNumber xsi:nil="true"></ImportSequenceNumber>
+          <Latitude xsi:nil="true"></Latitude>
+          <Line1 xsi:nil="true"></Line1>
+          <Line2 xsi:nil="true"></Line2>
+          <Line3 xsi:nil="true"></Line3>
+          <Longitude xsi:nil="true"></Longitude>
+          <Name xsi:nil="true"></Name>
+          <PostalCode xsi:nil="true"></PostalCode>
+          <PostOfficeBox xsi:nil="true"></PostOfficeBox>
+          <PrimaryContactName xsi:nil="true"></PrimaryContactName>
+          <ShippingMethodCode>1</ShippingMethodCode>
+          <StateOrProvince xsi:nil="true"></StateOrProvince>
+          <Telephone1 xsi:nil="true"></Telephone1>
+          <Telephone2 xsi:nil="true"></Telephone2>
+          <Telephone3 xsi:nil="true"></Telephone3>
+          <TimeZoneRuleVersionNumber xsi:nil="true"></TimeZoneRuleVersionNumber>
+          <UPSZone xsi:nil="true"></UPSZone>
+          <UTCOffset xsi:nil="true"></UTCOffset>
+          <UTCConversionTimeZoneCode xsi:nil="true"></UTCConversionTimeZoneCode>
+        </Address>
+        <Address>
+          <AddressNumber>2</AddressNumber>
+          <AddressTypeCode>1</AddressTypeCode>
+          <City xsi:nil="true"></City>
+          <County xsi:nil="true"></County>
+          <Country xsi:nil="true"></Country>
+          <Fax xsi:nil="true"></Fax>
+          <FreightTermsCode xsi:nil="true"></FreightTermsCode>
+          <ImportSequenceNumber xsi:nil="true"></ImportSequenceNumber>
+          <Latitude xsi:nil="true"></Latitude>
+          <Line1 xsi:nil="true"></Line1>
+          <Line2 xsi:nil="true"></Line2>
+          <Line3 xsi:nil="true"></Line3>
+          <Longitude xsi:nil="true"></Longitude>
+          <Name xsi:nil="true"></Name>
+          <PostalCode xsi:nil="true"></PostalCode>
+          <PostOfficeBox xsi:nil="true"></PostOfficeBox>
+          <PrimaryContactName xsi:nil="true"></PrimaryContactName>
+          <ShippingMethodCode>1</ShippingMethodCode>
+          <StateOrProvince xsi:nil="true"></StateOrProvince>
+          <Telephone1 xsi:nil="true"></Telephone1>
+          <Telephone2 xsi:nil="true"></Telephone2>
+          <Telephone3 xsi:nil="true"></Telephone3>
+          <TimeZoneRuleVersionNumber xsi:nil="true"></TimeZoneRuleVersionNumber>
+          <UPSZone xsi:nil="true"></UPSZone>
+          <UTCOffset xsi:nil="true"></UTCOffset>
+          <UTCConversionTimeZoneCode xsi:nil="true"></UTCConversionTimeZoneCode>
+        </Address>
+      </Addresses>
+    </Publisher>
+    <RootComponents>
+      <RootComponent type="61" schemaName="vox_/context.html" behavior="0" />
+      <RootComponent type="1" schemaName="account" behavior="1" />
+      <RootComponent type="1" schemaName="businessunit" behavior="1" />
+      <RootComponent type="1" schemaName="contact" behavior="1" />
+      <RootComponent type="1" schemaName="incident" behavior="1" />
+      <RootComponent type="1" schemaName="opportunity" behavior="1" />
+      <RootComponent type="1" schemaName="queue" behavior="1" />
+      <RootComponent type="1" schemaName="vox_aimodel" behavior="0" />
+      <RootComponent type="1" schemaName="vox_alertrule" behavior="0" />
+      <RootComponent type="1" schemaName="vox_channelsource" behavior="0" />
+      <RootComponent type="1" schemaName="vox_configuration" behavior="0" />
+      <RootComponent type="1" schemaName="vox_conversationinsight" behavior="0" />
+      <RootComponent type="1" schemaName="vox_conversationtopic" behavior="0" />
+      <RootComponent type="1" schemaName="vox_dimension" behavior="0" />
+      <RootComponent type="1" schemaName="vox_industrytemplate" behavior="0" />
+      <RootComponent type="1" schemaName="vox_insightcard" behavior="0" />
+      <RootComponent type="1" schemaName="vox_issue" behavior="0" />
+      <RootComponent type="1" schemaName="vox_job" behavior="0" />
+      <RootComponent type="1" schemaName="vox_metricdaily" behavior="0" />
+      <RootComponent type="1" schemaName="vox_metricdimension" behavior="0" />
+      <RootComponent type="1" schemaName="vox_metricinterval" behavior="0" />
+      <RootComponent type="1" schemaName="vox_narrative" behavior="0" />
+      <RootComponent type="1" schemaName="vox_phrasedaily" behavior="0" />
+      <RootComponent type="1" schemaName="vox_prompttemplate" behavior="0" />
+      <RootComponent type="1" schemaName="vox_segmentsnapshot" behavior="0" />
+      <RootComponent type="1" schemaName="vox_signal" behavior="0" />
+      <RootComponent type="1" schemaName="vox_topic" behavior="0" />
+      <RootComponent type="1" schemaName="vox_topicproposal" behavior="0" />
+      <RootComponent type="1" schemaName="vox_tracker" behavior="0" />
+      <RootComponent type="20" id="{63d29ecc-4eeb-f111-84e7-70a8a532f35e}" behavior="0" />
+      <RootComponent type="20" id="{7697a7c6-4eeb-f111-84e7-70a8a532f35e}" behavior="0" />
+      <RootComponent type="20" id="{9ed39ecc-4eeb-f111-84e7-70a8a532f35e}" behavior="0" />
+      <RootComponent type="300" schemaName="vox_vox_260dd" behavior="0" />
+      <RootComponent type="62" schemaName="vox_VoxAdmin" behavior="0" />
+      <RootComponent type="80" schemaName="vox_VoxAdmin" behavior="0" />
+      <RootComponent type="9" schemaName="vox_aiprovider" behavior="0" />
+      <RootComponent type="9" schemaName="vox_backfillscope" behavior="0" />
+      <RootComponent type="9" schemaName="vox_channel" behavior="0" />
+      <RootComponent type="9" schemaName="vox_comparison" behavior="0" />
+      <RootComponent type="9" schemaName="vox_direction" behavior="0" />
+      <RootComponent type="9" schemaName="vox_grouping" behavior="0" />
+      <RootComponent type="9" schemaName="vox_insightstatus" behavior="0" />
+      <RootComponent type="9" schemaName="vox_jobstatus" behavior="0" />
+      <RootComponent type="9" schemaName="vox_jobtype" behavior="0" />
+      <RootComponent type="9" schemaName="vox_lens" behavior="0" />
+      <RootComponent type="9" schemaName="vox_modelpurpose" behavior="0" />
+      <RootComponent type="9" schemaName="vox_outcome" behavior="0" />
+      <RootComponent type="9" schemaName="vox_processingstatus" behavior="0" />
+      <RootComponent type="9" schemaName="vox_proposalstatus" behavior="0" />
+      <RootComponent type="9" schemaName="vox_proposaltype" behavior="0" />
+      <RootComponent type="9" schemaName="vox_sentimentlabel" behavior="0" />
+      <RootComponent type="9" schemaName="vox_signaltype" behavior="0" />
+      <RootComponent type="9" schemaName="vox_topicstatus" behavior="0" />
+      <RootComponent type="9" schemaName="vox_trackertype" behavior="0" />
+      <RootComponent type="91" id="{53391561-2aeb-f111-84e7-70a8a532f35e}" schemaName="Vox.Plugins, Version=1.0.0.0, Culture=neutral, PublicKeyToken=1523099ac0af7b79" behavior="0" />
+      <RootComponent type="92" id="{58391561-2aeb-f111-84e7-70a8a532f35e}" behavior="0" />
+      <RootComponent type="92" id="{5b391561-2aeb-f111-84e7-70a8a532f35e}" behavior="0" />
+      <RootComponent type="92" id="{5e391561-2aeb-f111-84e7-70a8a532f35e}" behavior="0" />
+      <RootComponent type="92" id="{61391561-2aeb-f111-84e7-70a8a532f35e}" behavior="0" />
+      <RootComponent type="92" id="{64391561-2aeb-f111-84e7-70a8a532f35e}" behavior="0" />
+      <RootComponent type="92" id="{67391561-2aeb-f111-84e7-70a8a532f35e}" behavior="0" />
+      <RootComponent type="92" id="{6a391561-2aeb-f111-84e7-70a8a532f35e}" behavior="0" />
+      <RootComponent type="92" id="{6d391561-2aeb-f111-84e7-70a8a532f35e}" behavior="0" />
+      <RootComponent type="92" id="{70391561-2aeb-f111-84e7-70a8a532f35e}" behavior="0" />
+      <RootComponent type="92" id="{73391561-2aeb-f111-84e7-70a8a532f35e}" behavior="0" />
+      <RootComponent type="92" id="{76391561-2aeb-f111-84e7-70a8a532f35e}" behavior="0" />
+      <RootComponent type="92" id="{79391561-2aeb-f111-84e7-70a8a532f35e}" behavior="0" />
+      <RootComponent type="92" id="{7c391561-2aeb-f111-84e7-70a8a532f35e}" behavior="0" />
+      <RootComponent type="92" id="{7f391561-2aeb-f111-84e7-70a8a532f35e}" behavior="0" />
+      <RootComponent type="92" id="{82391561-2aeb-f111-84e7-70a8a532f35e}" behavior="0" />
+      <RootComponent type="92" id="{85391561-2aeb-f111-84e7-70a8a532f35e}" behavior="0" />
+      <RootComponent type="92" id="{88391561-2aeb-f111-84e7-70a8a532f35e}" behavior="0" />
+      <RootComponent type="92" id="{8b391561-2aeb-f111-84e7-70a8a532f35e}" behavior="0" />
+    </RootComponents>
+    <MissingDependencies>
+      <MissingDependency>
+        <Required type="1" schemaName="adx_portalcomment" displayName="Portal Comment" solution="PowerPages_RuntimeCore (1.0.2609.1)">
+          <package appName="Power Pages Core Package" version="1.1.2609.272">PowerPages_Core (1.1.2609.272)</package>
+        </Required>
+        <Dependent type="92" id="{64391561-2aeb-f111-84e7-70a8a532f35e}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="adx_portalcomment" displayName="Portal Comment" solution="PowerPages_RuntimeCore (1.0.2609.1)">
+          <package appName="Power Pages Core Package" version="1.1.2609.272">PowerPages_Core (1.1.2609.272)</package>
+        </Required>
+        <Dependent type="92" id="{67391561-2aeb-f111-84e7-70a8a532f35e}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="incident" displayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26094.1008">msdynce_ServiceAnchor (9.0.26094.1008)</package>
+        </Required>
+        <Dependent type="1" schemaName="incident" displayName="Case" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="msdyn_ocliveworkitem" displayName="Conversation" solution="OmnichannelBase (1.10.0.146)">
+          <package appName="UnifiedRoutingPrime" version="1.5.26101.281">UnifiedRoutingPrimeAnchor (1.5.26101.281)</package>
+        </Required>
+        <Dependent type="92" id="{6a391561-2aeb-f111-84e7-70a8a532f35e}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="msdyn_ocliveworkitem" displayName="Conversation" solution="OmnichannelBase (1.10.0.146)">
+          <package appName="UnifiedRoutingPrime" version="1.5.26101.281">UnifiedRoutingPrimeAnchor (1.5.26101.281)</package>
+        </Required>
+        <Dependent type="92" id="{6d391561-2aeb-f111-84e7-70a8a532f35e}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="msdyn_ocvoicemail" displayName="Voicemail" solution="OmnichannelTelephony (1.10.0.313)">
+          <package appName="ContactCenterAIPrime" version="1.5.27.26102998">msdyn_ContactCenterAIPrimeAnchor (1.5.27.26102998)</package>
+        </Required>
+        <Dependent type="92" id="{70391561-2aeb-f111-84e7-70a8a532f35e}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="msdyn_ocvoicemail" displayName="Voicemail" solution="OmnichannelTelephony (1.10.0.313)">
+          <package appName="ContactCenterAIPrime" version="1.5.27.26102998">msdyn_ContactCenterAIPrimeAnchor (1.5.27.26102998)</package>
+        </Required>
+        <Dependent type="92" id="{73391561-2aeb-f111-84e7-70a8a532f35e}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="opportunity" displayName="Opportunity" solution="msdynce_Sales (9.0.4.0076)">
+          <package appName="msdynce_Sales" version="9.0.26092.10001">msdynce_SalesAnchor (9.0.26092.10001)</package>
+        </Required>
+        <Dependent type="1" schemaName="opportunity" displayName="Opportunity" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="description" displayName="Description" parentSchemaName="adx_portalcomment" parentDisplayName="Portal Comment" solution="PowerPages_RuntimeCore (1.0.2609.1)">
+          <package appName="Power Pages Core Package" version="1.1.2609.272">PowerPages_Core (1.1.2609.272)</package>
+        </Required>
+        <Dependent type="92" id="{67391561-2aeb-f111-84e7-70a8a532f35e}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="description" displayName="Description" parentSchemaName="msdyn_ocvoicemail" parentDisplayName="Voicemail" solution="OmnichannelTelephony (1.10.0.313)">
+          <package appName="ContactCenterAIPrime" version="1.5.27.26102998">msdyn_ContactCenterAIPrimeAnchor (1.5.27.26102998)</package>
+        </Required>
+        <Dependent type="92" id="{73391561-2aeb-f111-84e7-70a8a532f35e}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="name" displayName="Topic" parentSchemaName="opportunity" parentDisplayName="Opportunity" solution="msdynce_Sales (9.0.4.0076)">
+          <package appName="msdynce_Sales" version="9.0.26092.10001">msdynce_SalesAnchor (9.0.26092.10001)</package>
+        </Required>
+        <Dependent type="10" schemaName="vox_conversationinsight_vox_opportunity" displayName="vox_conversationinsight_vox_opportunity" parentSchemaName="opportunity" parentDisplayName="Opportunity" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="regardingobjectid" displayName="Regarding" parentSchemaName="adx_portalcomment" parentDisplayName="Portal Comment" solution="Active" />
+        <Dependent type="92" id="{67391561-2aeb-f111-84e7-70a8a532f35e}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="regardingobjectid" displayName="Regarding" parentSchemaName="msdyn_ocvoicemail" parentDisplayName="Voicemail" solution="Active" />
+        <Dependent type="92" id="{73391561-2aeb-f111-84e7-70a8a532f35e}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="statecode" displayName="Activity Status" parentSchemaName="adx_portalcomment" parentDisplayName="Portal Comment" solution="PowerPages_RuntimeCore (1.0.2609.1)">
+          <package appName="Power Pages Core Package" version="1.1.2609.272">PowerPages_Core (1.1.2609.272)</package>
+        </Required>
+        <Dependent type="92" id="{67391561-2aeb-f111-84e7-70a8a532f35e}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="statecode" displayName="State" parentSchemaName="msdyn_ocliveworkitem" parentDisplayName="Conversation" solution="OmnichannelBase (1.10.0.146)">
+          <package appName="UnifiedRoutingPrime" version="1.5.26101.281">UnifiedRoutingPrimeAnchor (1.5.26101.281)</package>
+        </Required>
+        <Dependent type="92" id="{6d391561-2aeb-f111-84e7-70a8a532f35e}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="statecode" displayName="Voicemail Status" parentSchemaName="msdyn_ocvoicemail" parentDisplayName="Voicemail" solution="OmnichannelTelephony (1.10.0.313)">
+          <package appName="ContactCenterAIPrime" version="1.5.27.26102998">msdyn_ContactCenterAIPrimeAnchor (1.5.27.26102998)</package>
+        </Required>
+        <Dependent type="92" id="{73391561-2aeb-f111-84e7-70a8a532f35e}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="subject" displayName="Subject" parentSchemaName="adx_portalcomment" parentDisplayName="Portal Comment" solution="PowerPages_RuntimeCore (1.0.2609.1)">
+          <package appName="Power Pages Core Package" version="1.1.2609.272">PowerPages_Core (1.1.2609.272)</package>
+        </Required>
+        <Dependent type="92" id="{67391561-2aeb-f111-84e7-70a8a532f35e}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="subject" displayName="Subject" parentSchemaName="msdyn_ocvoicemail" parentDisplayName="Voicemail" solution="OmnichannelTelephony (1.10.0.313)">
+          <package appName="ContactCenterAIPrime" version="1.5.27.26102998">msdyn_ContactCenterAIPrimeAnchor (1.5.27.26102998)</package>
+        </Required>
+        <Dependent type="92" id="{73391561-2aeb-f111-84e7-70a8a532f35e}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="title" displayName="Case Title" parentSchemaName="incident" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26094.1008">msdynce_ServiceAnchor (9.0.26094.1008)</package>
+        </Required>
+        <Dependent type="10" schemaName="vox_conversationinsight_vox_case" displayName="vox_conversationinsight_vox_case" parentSchemaName="incident" parentDisplayName="Case" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="title" displayName="Case Title" parentSchemaName="incident" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26094.1008">msdynce_ServiceAnchor (9.0.26094.1008)</package>
+        </Required>
+        <Dependent type="10" schemaName="vox_issue_vox_case" displayName="vox_issue_vox_case" parentSchemaName="incident" parentDisplayName="Case" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="61" schemaName="msdyn_/Images/AppModule_Default_Icon.png" displayName="msdyn_/Images/AppModule_Default_Icon.png" solution="AppModuleWebResources (2.5)">
+          <package appName="AppModule Web Resources Package" version="2.5">AppModuleWebResources (2.5)</package>
+        </Required>
+        <Dependent type="80" schemaName="vox_VoxAdmin" displayName="Vox Admin" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="SettingDefinition" displayName="AppChannel" solution="msdyn_AppFrameworkInfraExtensions (1.0.0.27)" id.uniquename="AppChannel">
+          <package appName="PowerAppsAppFramework Package" version="1.0.0.27">PowerAppsAppFramework_Anchor (1.0.0.27)</package>
+        </Required>
+        <Dependent type="AppSetting" displayName="parentappmoduleid.uniquename=vox_VoxAdmin,settingdefinitionid.uniquename=AppChannel" id.parentappmoduleid.uniquename="vox_VoxAdmin" id.settingdefinitionid.uniquename="AppChannel" />
+      </MissingDependency>
+    </MissingDependencies>
+  </SolutionManifest>
+</ImportExportXml>

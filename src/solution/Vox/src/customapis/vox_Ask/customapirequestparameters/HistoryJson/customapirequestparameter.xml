@@ -1,0 +1,9 @@
+<customapirequestparameter uniquename="HistoryJson">
+  <displayname default="HistoryJson">
+    <label description="HistoryJson" languagecode="1033" />
+  </displayname>
+  <iscustomizable>1</iscustomizable>
+  <isoptional>1</isoptional>
+  <name>HistoryJson</name>
+  <type>10</type>
+</customapirequestparameter>

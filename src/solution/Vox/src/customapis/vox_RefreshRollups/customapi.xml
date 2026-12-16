@@ -1,0 +1,19 @@
+<customapi uniquename="vox_RefreshRollups">
+  <allowedcustomprocessingsteptype>0</allowedcustomprocessingsteptype>
+  <bindingtype>0</bindingtype>
+  <description default="Vox: Refresh rollups">
+    <label description="Vox: Refresh rollups" languagecode="1033" />
+  </description>
+  <displayname default="Vox: Refresh rollups">
+    <label description="Vox: Refresh rollups" languagecode="1033" />
+  </displayname>
+  <executeprivilegename>prvReadvox_metricdaily</executeprivilegename>
+  <iscustomizable>1</iscustomizable>
+  <isfunction>0</isfunction>
+  <isprivate>0</isprivate>
+  <name>vox_RefreshRollups</name>
+  <plugintypeid>
+    <plugintypeexportkey>207fc24e-40eb-f111-84e7-70a8a532f35e</plugintypeexportkey>
+  </plugintypeid>
+  <workflowsdkstepenabled>0</workflowsdkstepenabled>
+</customapi>

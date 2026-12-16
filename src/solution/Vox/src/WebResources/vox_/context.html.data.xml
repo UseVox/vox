@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WebResource xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <WebResourceId>{afcf0083-bb59-4b80-937f-a684ab72c014}</WebResourceId>
+  <Name>vox_/context.html</Name>
+  <DisplayName>Vox · Customer intelligence</DisplayName>
+  <WebResourceType>1</WebResourceType>
+  <IntroducedVersion>0.4.0.0</IntroducedVersion>
+  <IsEnabledForMobileClient>1</IsEnabledForMobileClient>
+  <IsAvailableForMobileOffline>0</IsAvailableForMobileOffline>
+  <IsHidden>0</IsHidden>
+  <IsCustomizable>1</IsCustomizable>
+  <CanBeDeleted>1</CanBeDeleted>
+  <FileName>/WebResources/vox_context.htmlafcf0083-bb59-4b80-937f-a684ab72c014</FileName>
+</WebResource>

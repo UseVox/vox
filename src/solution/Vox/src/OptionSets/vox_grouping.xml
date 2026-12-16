@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<optionset Name="vox_grouping" localizedName="Vox Issue Grouping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <OptionSetType>picklist</OptionSetType>
+  <IsGlobal>1</IsGlobal>
+  <IntroducedVersion>0.1.0.0</IntroducedVersion>
+  <IsCustomizable>1</IsCustomizable>
+  <displaynames>
+    <displayname description="Vox Issue Grouping" languagecode="1033" />
+  </displaynames>
+  <options>
+    <option value="586200000" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Case" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="586200001" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Email thread" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="586200002" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Inferred" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="586200003" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Manual" languagecode="1033" />
+      </labels>
+    </option>
+  </options>
+</optionset>

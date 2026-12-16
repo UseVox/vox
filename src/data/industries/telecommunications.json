@@ -1,0 +1,21 @@
+{
+  "name": "Telecommunications & broadband",
+  "description": "Broadband, mobile, TV and home phone providers.",
+  "topics": [
+    { "name": "Billing & payments", "description": "Bills, charges, direct debits, invoices, payment problems.", "lenses": "Service", "children": [
+      { "name": "Unexpected or incorrect charges", "description": "Higher than expected bills, double charges, charges not recognised." },
+      { "name": "Payments & direct debit", "description": "Setting up or failed payments, direct debit changes." },
+      { "name": "Viewing bills & invoices", "description": "Cannot find or view invoices, statement questions." }
+    ]},
+    { "name": "Pricing & contract changes", "description": "Price rises, contract terms, discounts ending, loyalty offers.", "lenses": "Service,Marketing,Sales" },
+    { "name": "Refunds & credits", "description": "Refunds, credits, goodwill gestures and compensation not received or disputed.", "lenses": "Service" },
+    { "name": "Orders & delivery", "description": "New orders, equipment and router delivery, tracking, missing parcels.", "lenses": "Service,Product" },
+    { "name": "Installation & engineer visits", "description": "Install appointments, missed engineer visits, rebooking, incomplete installs.", "lenses": "Service" },
+    { "name": "Faults, outages & speed", "description": "Connection drops, outages, slow speeds, line faults, Wi-Fi problems.", "lenses": "Service,Product" },
+    { "name": "Account access & self-service", "description": "Login, password reset, app and website account problems, changing details.", "lenses": "Service,Product" },
+    { "name": "Upgrades & new services", "description": "Upgrading packages, adding TV/mobile, availability checks, competitor price matching.", "lenses": "Sales,Marketing" },
+    { "name": "Moving home", "description": "Moving service to a new address.", "lenses": "Service,Sales" },
+    { "name": "Cancellations & leaving", "description": "Requests to cancel, early termination fees, switching to competitors.", "lenses": "Service,Sales,Marketing" },
+    { "name": "Complaints about service", "description": "General dissatisfaction with how a previous contact was handled.", "lenses": "Service" }
+  ]
+}

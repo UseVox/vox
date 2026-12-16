@@ -1,0 +1,19 @@
+<customapi uniquename="vox_TestModel">
+  <allowedcustomprocessingsteptype>0</allowedcustomprocessingsteptype>
+  <bindingtype>0</bindingtype>
+  <description default="Vox: Test AI model">
+    <label description="Vox: Test AI model" languagecode="1033" />
+  </description>
+  <displayname default="Vox: Test AI model">
+    <label description="Vox: Test AI model" languagecode="1033" />
+  </displayname>
+  <executeprivilegename>prvWritevox_configuration</executeprivilegename>
+  <iscustomizable>1</iscustomizable>
+  <isfunction>0</isfunction>
+  <isprivate>0</isprivate>
+  <name>vox_TestModel</name>
+  <plugintypeid>
+    <plugintypeexportkey>76255acb-37eb-f111-84e7-70a8a532f35e</plugintypeexportkey>
+  </plugintypeid>
+  <workflowsdkstepenabled>0</workflowsdkstepenabled>
+</customapi>

@@ -1,0 +1,51 @@
+{
+  "name": "vox_CaptureBatch",
+  "title": "vox_CaptureBatch",
+  "type": "Microsoft.PowerApps/dataverseOperation",
+  "properties": {
+    "displayName": "vox_CaptureBatch",
+    "swagger": {
+      "swagger": "2.0",
+      "info": {
+        "title": "vox_CaptureBatch",
+        "version": "1.0"
+      },
+      "basePath": "/api/data/v9.2",
+      "paths": {
+        "/vox_CaptureBatch": {
+          "post": {
+            "operationId": "vox_CaptureBatch",
+            "parameters": [
+              {
+                "name": "EntityName",
+                "in": "body",
+                "required": true,
+                "type": "string",
+                "x-ms-dataverse-type": "StringType",
+                "x-ms-csdl-type": "Edm.String"
+              },
+              {
+                "name": "Ids",
+                "in": "body",
+                "required": true,
+                "type": "array",
+                "x-ms-dataverse-type": "CollectionType",
+                "x-ms-csdl-type": "Collection(Edm.String)"
+              }
+            ],
+            "responses": {
+              "200": {
+                "description": "Success",
+                "schema": {
+                  "type": "object",
+                  "x-ms-dataverse-type": "LookupType",
+                  "x-ms-csdl-type": "mscrm.vox_CaptureBatchResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

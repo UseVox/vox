@@ -1,0 +1,19 @@
+<customapi uniquename="vox_BackfillPage">
+  <allowedcustomprocessingsteptype>0</allowedcustomprocessingsteptype>
+  <bindingtype>0</bindingtype>
+  <description default="Vox: Backfill page">
+    <label description="Vox: Backfill page" languagecode="1033" />
+  </description>
+  <displayname default="Vox: Backfill page">
+    <label description="Vox: Backfill page" languagecode="1033" />
+  </displayname>
+  <executeprivilegename>prvWritevox_configuration</executeprivilegename>
+  <iscustomizable>1</iscustomizable>
+  <isfunction>0</isfunction>
+  <isprivate>0</isprivate>
+  <name>vox_BackfillPage</name>
+  <plugintypeid>
+    <plugintypeexportkey>a5ae8030-38eb-f111-84e7-70a8a532f35e</plugintypeexportkey>
+  </plugintypeid>
+  <workflowsdkstepenabled>0</workflowsdkstepenabled>
+</customapi>

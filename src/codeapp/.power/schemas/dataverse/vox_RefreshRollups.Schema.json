@@ -1,0 +1,59 @@
+{
+  "name": "vox_RefreshRollups",
+  "title": "vox_RefreshRollups",
+  "type": "Microsoft.PowerApps/dataverseOperation",
+  "properties": {
+    "displayName": "vox_RefreshRollups",
+    "swagger": {
+      "swagger": "2.0",
+      "info": {
+        "title": "vox_RefreshRollups",
+        "version": "1.0"
+      },
+      "basePath": "/api/data/v9.2",
+      "paths": {
+        "/vox_RefreshRollups": {
+          "post": {
+            "operationId": "vox_RefreshRollups",
+            "parameters": [
+              {
+                "name": "Since",
+                "in": "body",
+                "required": false,
+                "type": "string",
+                "x-ms-dataverse-type": "StringType",
+                "x-ms-csdl-type": "Edm.String"
+              },
+              {
+                "name": "RangeFrom",
+                "in": "body",
+                "required": false,
+                "type": "string",
+                "x-ms-dataverse-type": "StringType",
+                "x-ms-csdl-type": "Edm.String"
+              },
+              {
+                "name": "RangeTo",
+                "in": "body",
+                "required": false,
+                "type": "string",
+                "x-ms-dataverse-type": "StringType",
+                "x-ms-csdl-type": "Edm.String"
+              }
+            ],
+            "responses": {
+              "200": {
+                "description": "Success",
+                "schema": {
+                  "type": "object",
+                  "x-ms-dataverse-type": "LookupType",
+                  "x-ms-csdl-type": "mscrm.vox_RefreshRollupsResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

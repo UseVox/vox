@@ -1,0 +1,9 @@
+<customapirequestparameter uniquename="Kind">
+  <displayname default="Kind">
+    <label description="Kind" languagecode="1033" />
+  </displayname>
+  <iscustomizable>1</iscustomizable>
+  <isoptional>0</isoptional>
+  <name>Kind</name>
+  <type>10</type>
+</customapirequestparameter>

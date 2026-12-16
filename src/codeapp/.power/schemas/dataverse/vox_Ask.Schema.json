@@ -1,0 +1,59 @@
+{
+  "name": "vox_Ask",
+  "title": "vox_Ask",
+  "type": "Microsoft.PowerApps/dataverseOperation",
+  "properties": {
+    "displayName": "vox_Ask",
+    "swagger": {
+      "swagger": "2.0",
+      "info": {
+        "title": "vox_Ask",
+        "version": "1.0"
+      },
+      "basePath": "/api/data/v9.2",
+      "paths": {
+        "/vox_Ask": {
+          "post": {
+            "operationId": "vox_Ask",
+            "parameters": [
+              {
+                "name": "Question",
+                "in": "body",
+                "required": true,
+                "type": "string",
+                "x-ms-dataverse-type": "StringType",
+                "x-ms-csdl-type": "Edm.String"
+              },
+              {
+                "name": "FiltersJson",
+                "in": "body",
+                "required": false,
+                "type": "string",
+                "x-ms-dataverse-type": "StringType",
+                "x-ms-csdl-type": "Edm.String"
+              },
+              {
+                "name": "HistoryJson",
+                "in": "body",
+                "required": false,
+                "type": "string",
+                "x-ms-dataverse-type": "StringType",
+                "x-ms-csdl-type": "Edm.String"
+              }
+            ],
+            "responses": {
+              "200": {
+                "description": "Success",
+                "schema": {
+                  "type": "object",
+                  "x-ms-dataverse-type": "LookupType",
+                  "x-ms-csdl-type": "mscrm.vox_AskResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

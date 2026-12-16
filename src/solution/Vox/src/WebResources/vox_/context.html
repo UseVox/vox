@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vox customer intelligence</title>
+<style>
+body{font:14px/1.45 "Segoe UI",sans-serif;color:#242540;margin:12px;background:white}
+header,article{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+header{flex-wrap:wrap}h1{font-size:17px;margin:0}article{border-top:1px solid #e4e4ef;padding:10px 0}
+a{color:#5339bf;text-decoration:none;font-weight:600}a:hover{text-decoration:underline}
+time{white-space:nowrap;color:#525870;font-size:12px}
+strong{color:#b14336;font-size:12px}p{margin:5px 0;color:#525870}
+#status{background:#f4f2ff;padding:10px;border-radius:8px;margin:12px 0}
+</style>
+</head>
+<body>
+<header><h1>Vox · Customer intelligence</h1></header>
+<p id="status" role="status">Checking conversation history…</p>
+<main></main>
+<script>
+"use strict";
+const statusLine = document.querySelector("#status");
+const query = new URLSearchParams(location.search);
+const id = (query.get("id") || "").replace(/^\{|\}$/g,"");
+const entity = query.get("typename") || new Map([["1","account"],["2","contact"],["3","opportunity"],["112","incident"]]).get(query.get("type"));
+const lookup = new Map([["account","account"],["contact","contact"],["opportunity","opportunity"],["incident","case"]]).get(entity);
+function add(parent,tag,text,url) {
+  const el = document.createElement(tag);
+  el.textContent = text;
+  if (url) { el.href = url; el.target = "_blank"; el.rel = "noopener noreferrer"; }
+  parent.append(el);
+  return el;
+}
+async function read(path) {
+  const res = await fetch("/api/data/v9.2/"+path,{mode:"same-origin",credentials:"same-origin",headers:{Accept:"application/json"}});
+  if (!res.ok) throw Error("Unable to load");
+  return (await res.json()).value;
+}
+async function render() {
+  if (!lookup || !/^[a-f0-9]{8}(-[a-f0-9]{4}){3}-[a-f0-9]{12}$/i.test(id)) {
+    statusLine.textContent = "Save the record and pass its type and ID to the Vox panel.";
+    return;
+  }
+  const [rows,apps] = await Promise.all([
+    read("vox_conversationinsights?$select=vox_conversationinsightid,vox_startedon,vox_reason,vox_churnrisk,vox_isrepeat,vox_activitytypecode&$filter=vox_status eq 586200003 and _vox_"+lookup+"_value eq "+id+"&$orderby=vox_startedon desc&$top=8"),
+    read("canvasapps?$select=appopenuri&$filter=name eq 'vox_vox_260dd'").catch(()=>[])
+  ]);
+  function route(view,key) {
+    if (!apps[0]?.appopenuri?.startsWith("https://apps.powerapps.com/play/")) return;
+    const url = new URL(apps[0].appopenuri);
+    url.searchParams.set("view",view);
+    url.searchParams.set("id",key);
+    return url.href;
+  }
+  const open = route(lookup,id);
+  if (open) add(document.querySelector("header"),"a","Open in Vox ↗",open);
+  statusLine.textContent = rows.length ? "Latest "+rows.length+" accessible conversations · "+rows.filter(r=>r.vox_churnrisk>=0.6).length+" high churn risk · "+rows.filter(r=>r.vox_isrepeat).length+" repeat flags" : "No analysed conversations visible for this record.";
+  for (const row of rows) {
+    const entry = add(document.querySelector("main"),"article","");
+    const item = add(entry,"div","");
+    const link = route("conversation",row.vox_conversationinsightid);
+    add(item,link?"a":"b",row.vox_reason || "Conversation",link);
+    add(item,"p",row.vox_activitytypecode || "Activity");
+    add(item,"strong",[row.vox_isrepeat && "Repeat flag",row.vox_churnrisk>=0.6 && "High churn risk"].filter(Boolean).join(" · "));
+    add(entry,"time",new Date(row.vox_startedon).toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"}));
+  }
+}
+render().catch(()=>{statusLine.textContent="Cannot load Vox. Check your Dataverse connection and read permissions."});
+</script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+<botcomponent_connectionreferenceset>
+  <botcomponent_connectionreference botcomponentid.schemaname="vox_Vox.tool.Performanunboundactioninselectedenvironment_BwC" connectionreferenceid.connectionreferencelogicalname="vox_Vox.cr.shared_commondataserviceforapps.81bbeacc-9a9f-47e4-b9e6-e1526f0cb9b4">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_connectionreference>
+</botcomponent_connectionreferenceset>

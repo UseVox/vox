@@ -1,0 +1,51 @@
+{
+  "name": "Financial services & banking",
+  "description": "Banks, lenders, payments and investment providers.",
+  "topics": [
+    {
+      "name": "Payments & transfers",
+      "description": "Failed, delayed or missing payments and transfers.",
+      "lenses": "Service"
+    },
+    {
+      "name": "Cards",
+      "description": "Lost, stolen, blocked or declined cards; card limits.",
+      "lenses": "Service"
+    },
+    {
+      "name": "Fraud & security",
+      "description": "Suspicious activity, scams, security checks.",
+      "lenses": "Service"
+    },
+    {
+      "name": "Fees & charges",
+      "description": "Unexpected fees, interest, charges disputes.",
+      "lenses": "Service,Marketing"
+    },
+    {
+      "name": "Accounts & onboarding",
+      "description": "Opening, closing or changing accounts; ID checks.",
+      "lenses": "Sales,Service"
+    },
+    {
+      "name": "Lending & mortgages",
+      "description": "Loans, credit decisions, mortgage applications.",
+      "lenses": "Sales"
+    },
+    {
+      "name": "Online & mobile banking",
+      "description": "App and website access and functionality.",
+      "lenses": "Product"
+    },
+    {
+      "name": "Statements & documents",
+      "description": "Statements, tax documents, letters.",
+      "lenses": "Service"
+    },
+    {
+      "name": "Complaints about service",
+      "description": "Dissatisfaction with how a previous contact was handled.",
+      "lenses": "Service"
+    }
+  ]
+}

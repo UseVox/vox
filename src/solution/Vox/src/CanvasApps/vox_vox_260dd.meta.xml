@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CanvasApp xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Name>vox_vox_260dd</Name>
+  <AppVersion>2026-11-28T17:12:48Z</AppVersion>
+  <Status>Ready</Status>
+  <CreatedByClientVersion>0.0.0.0</CreatedByClientVersion>
+  <MinClientVersion>0.0.0.0</MinClientVersion>
+  <Tags>{}</Tags>
+  <IsCdsUpgraded>0</IsCdsUpgraded>
+  <GalleryItemId xsi:nil="true"></GalleryItemId>
+  <BackgroundColor>RGBA(255,255,255,1)</BackgroundColor>
+  <DisplayName>Vox</DisplayName>
+  <Description>Vox — what are your customers telling you?</Description>
+  <CommitMessage xsi:nil="true"></CommitMessage>
+  <Publisher xsi:nil="true"></Publisher>
+  <AuthorizationReferences>[]</AuthorizationReferences>
+  <ConnectionReferences>{}</ConnectionReferences>
+  <DatabaseReferences>{"default.cds":{"databaseDetails":{"referenceType":"Environmental","environmentName":"default.cds","overrideValues":{"status":"NotSpecified","environmentVariableName":""}},"dataSources":{"conversationinsights":{"entitySetName":"vox_conversationinsights","logicalName":"vox_conversationinsight"},"voxtopics":{"entitySetName":"vox_topics","logicalName":"vox_topic"},"voxissues":{"entitySetName":"vox_issues","logicalName":"vox_issue"},"contacts":{"entitySetName":"contacts","logicalName":"contact"},"accounts":{"entitySetName":"accounts","logicalName":"account"},"environment_39a902ba":{"entitySetName":"Environment","logicalName":"environment_39a902ba"},"voxconfigurations":{"entitySetName":"vox_configurations","logicalName":"vox_configuration"},"voxaimodels":{"entitySetName":"vox_aimodels","logicalName":"vox_aimodel"},"voxchannelsources":{"entitySetName":"vox_channelsources","logicalName":"vox_channelsource"},"voxprompttemplates":{"entitySetName":"vox_prompttemplates","logicalName":"vox_prompttemplate"},"voxindustrytemplates":{"entitySetName":"vox_industrytemplates","logicalName":"vox_industrytemplate"},"voxdimensions":{"entitySetName":"vox_dimensions","logicalName":"vox_dimension"},"voxmetrics_daily_":{"entitySetName":"vox_metricdailies","logicalName":"vox_metricdaily"},"voxmetrics_dimension_":{"entitySetName":"vox_metricdimensions","logicalName":"vox_metricdimension"},"voxphrases_daily_":{"entitySetName":"vox_phrasedailies","logicalName":"vox_phrasedaily"},"voxmetrics_15min_":{"entitySetName":"vox_metricintervals","logicalName":"vox_metricinterval"},"voxsignals":{"entitySetName":"vox_signals","logicalName":"vox_signal"},"tasks":{"entitySetName":"tasks","logicalName":"task"},"systemusers":{"entitySetName":"systemusers","logicalName":"systemuser"},"opportunities":{"entitySetName":"opportunities","logicalName":"opportunity","isHidden":false},"transactioncurrencies":{"entitySetName":"transactioncurrencies","logicalName":"transactioncurrency","isHidden":false},"vox_alertrules":{"entitySetName":"vox_alertrules","logicalName":"vox_alertrule","isHidden":false}}}}</DatabaseReferences>
+  <AppComponents>[]</AppComponents>
+  <AppComponentDependencies>[]</AppComponentDependencies>
+  <CanConsumeAppPass>1</CanConsumeAppPass>
+  <CanvasAppType>4</CanvasAppType>
+  <BypassConsent>0</BypassConsent>
+  <AdminControlBypassConsent>0</AdminControlBypassConsent>
+  <EmbeddedApp xsi:nil="true"></EmbeddedApp>
+  <IntroducedVersion>1.0</IntroducedVersion>
+  <CdsDependencies>{"cdsdependencies":[{"logicalname":"vox_conversationinsight","componenttype":1},{"logicalname":"vox_topic","componenttype":1},{"logicalname":"vox_issue","componenttype":1},{"logicalname":"contact","componenttype":1},{"logicalname":"account","componenttype":1},{"logicalname":"vox_configuration","componenttype":1},{"logicalname":"vox_aimodel","componenttype":1},{"logicalname":"vox_channelsource","componenttype":1},{"logicalname":"vox_prompttemplate","componenttype":1},{"logicalname":"vox_industrytemplate","componenttype":1},{"logicalname":"vox_dimension","componenttype":1},{"logicalname":"vox_metricdaily","componenttype":1},{"logicalname":"vox_metricdimension","componenttype":1},{"logicalname":"vox_phrasedaily","componenttype":1},{"logicalname":"vox_metricinterval","componenttype":1},{"logicalname":"vox_signal","componenttype":1},{"logicalname":"task","componenttype":1},{"logicalname":"systemuser","componenttype":1},{"logicalname":"opportunity","componenttype":1},{"logicalname":"transactioncurrency","componenttype":1},{"logicalname":"vox_alertrule","componenttype":1}]}</CdsDependencies>
+  <IsCustomizable>1</IsCustomizable>
+  <CodeAppPackageUris>
+    <CodeAppPackageUri>/CanvasApps/vox_vox_260dd_CodeAppPackages/index.html_ContentType_text/html</CodeAppPackageUri>
+    <CodeAppPackageUri>/CanvasApps/vox_vox_260dd_CodeAppPackages/.pa/power.config.json_ContentType_application/json</CodeAppPackageUri>
+    <CodeAppPackageUri>/CanvasApps/vox_vox_260dd_CodeAppPackages/assets/Account-DSrGKov3.js_ContentType_application/javascript</CodeAppPackageUri>
+    <CodeAppPackageUri>/CanvasApps/vox_vox_260dd_CodeAppPackages/assets/Admin-BmoQ3hne.js_ContentType_application/javascript</CodeAppPackageUri>
+    <CodeAppPackageUri>/CanvasApps/vox_vox_260dd_CodeAppPackages/assets/Ask-AS8balOz.js_ContentType_application/javascript</CodeAppPackageUri>
+    <CodeAppPackageUri>/CanvasApps/vox_vox_260dd_CodeAppPackages/assets/Conversations-DYJMm495.js_ContentType_application/javascript</CodeAppPackageUri>
+    <CodeAppPackageUri>/CanvasApps/vox_vox_260dd_CodeAppPackages/assets/Customers-CRR_4qOC.js_ContentType_application/javascript</CodeAppPackageUri>
+    <CodeAppPackageUri>/CanvasApps/vox_vox_260dd_CodeAppPackages/assets/Dashboard-DUO34Jbp.js_ContentType_application/javascript</CodeAppPackageUri>
+    <CodeAppPackageUri>/CanvasApps/vox_vox_260dd_CodeAppPackages/assets/ExplainPanel-CqDQ1gnA.js_ContentType_application/javascript</CodeAppPackageUri>
+    <CodeAppPackageUri>/CanvasApps/vox_vox_260dd_CodeAppPackages/assets/Friction-CGtDiydy.js_ContentType_application/javascript</CodeAppPackageUri>
+    <CodeAppPackageUri>/CanvasApps/vox_vox_260dd_CodeAppPackages/assets/Lenses-B4MGiVcB.js_ContentType_application/javascript</CodeAppPackageUri>
+    <CodeAppPackageUri>/CanvasApps/vox_vox_260dd_CodeAppPackages/assets/Live-BBjXEVN2.js_ContentType_application/javascript</CodeAppPackageUri>
+    <CodeAppPackageUri>/CanvasApps/vox_vox_260dd_CodeAppPackages/assets/RecordLink-BY8gYzgN.js_ContentType_application/javascript</CodeAppPackageUri>
+    <CodeAppPackageUri>/CanvasApps/vox_vox_260dd_CodeAppPackages/assets/Repeat-DaVJ2w7Y.js_ContentType_application/javascript</CodeAppPackageUri>
+    <CodeAppPackageUri>/CanvasApps/vox_vox_260dd_CodeAppPackages/assets/Setup-DkSHWsap.js_ContentType_application/javascript</CodeAppPackageUri>
+    <CodeAppPackageUri>/CanvasApps/vox_vox_260dd_CodeAppPackages/assets/Tab-C1-wCEic.js_ContentType_application/javascript</CodeAppPackageUri>
+    <CodeAppPackageUri>/CanvasApps/vox_vox_260dd_CodeAppPackages/assets/Textarea-C3nSphjk.js_ContentType_application/javascript</CodeAppPackageUri>
+    <CodeAppPackageUri>/CanvasApps/vox_vox_260dd_CodeAppPackages/assets/Topics-DXueQzKD.js_ContentType_application/javascript</CodeAppPackageUri>
+    <CodeAppPackageUri>/CanvasApps/vox_vox_260dd_CodeAppPackages/assets/Trends-CnShftu1.js_ContentType_application/javascript</CodeAppPackageUri>
+    <CodeAppPackageUri>/CanvasApps/vox_vox_260dd_CodeAppPackages/assets/ai-IbfJoP8u.js_ContentType_application/javascript</CodeAppPackageUri>
+    <CodeAppPackageUri>/CanvasApps/vox_vox_260dd_CodeAppPackages/assets/charts-DVODCXgR.js_ContentType_application/javascript</CodeAppPackageUri>
+    <CodeAppPackageUri>/CanvasApps/vox_vox_260dd_CodeAppPackages/assets/chunk-0-1l-4XQkI.js_ContentType_application/javascript</CodeAppPackageUri>
+    <CodeAppPackageUri>/CanvasApps/vox_vox_260dd_CodeAppPackages/assets/index-BGy2HYKU.js_ContentType_application/javascript</CodeAppPackageUri>
+    <CodeAppPackageUri>/CanvasApps/vox_vox_260dd_CodeAppPackages/assets/index-D6N4s4kY.css_ContentType_text/css</CodeAppPackageUri>
+  </CodeAppPackageUris>
+</CanvasApp>

@@ -1,0 +1,131 @@
+{
+  "version": "1.0",
+  "appId": "00000000-0000-0000-0000-000000000000",
+  "appDisplayName": "Vox",
+  "region": "prod",
+  "appType": "CodeApp",
+  "environmentId": "00000000-0000-0000-0000-000000000000",
+  "description": "Vox — what are your customers telling you?",
+  "buildPath": "./dist",
+  "buildEntryPoint": "index.html",
+  "localAppUrl": "http://localhost:3000",
+  "logoPath": "Default",
+  "connectionReferences": {},
+  "databaseReferences": {
+    "default.cds": {
+      "dataSources": {
+        "conversationinsights": {
+          "entitySetName": "vox_conversationinsights",
+          "logicalName": "vox_conversationinsight",
+          "isHidden": false
+        },
+        "voxtopics": {
+          "entitySetName": "vox_topics",
+          "logicalName": "vox_topic",
+          "isHidden": false
+        },
+        "voxissues": {
+          "entitySetName": "vox_issues",
+          "logicalName": "vox_issue",
+          "isHidden": false
+        },
+        "contacts": {
+          "entitySetName": "contacts",
+          "logicalName": "contact",
+          "isHidden": false
+        },
+        "accounts": {
+          "entitySetName": "accounts",
+          "logicalName": "account",
+          "isHidden": false
+        },
+        "environment_39a902ba": {
+          "entitySetName": "Environment",
+          "logicalName": "environment_39a902ba",
+          "isHidden": false
+        },
+        "voxconfigurations": {
+          "entitySetName": "vox_configurations",
+          "logicalName": "vox_configuration",
+          "isHidden": false
+        },
+        "voxaimodels": {
+          "entitySetName": "vox_aimodels",
+          "logicalName": "vox_aimodel",
+          "isHidden": false
+        },
+        "voxchannelsources": {
+          "entitySetName": "vox_channelsources",
+          "logicalName": "vox_channelsource",
+          "isHidden": false
+        },
+        "voxprompttemplates": {
+          "entitySetName": "vox_prompttemplates",
+          "logicalName": "vox_prompttemplate",
+          "isHidden": false
+        },
+        "voxindustrytemplates": {
+          "entitySetName": "vox_industrytemplates",
+          "logicalName": "vox_industrytemplate",
+          "isHidden": false
+        },
+        "voxdimensions": {
+          "entitySetName": "vox_dimensions",
+          "logicalName": "vox_dimension",
+          "isHidden": false
+        },
+        "voxmetrics_daily_": {
+          "entitySetName": "vox_metricdailies",
+          "logicalName": "vox_metricdaily",
+          "isHidden": false
+        },
+        "voxmetrics_dimension_": {
+          "entitySetName": "vox_metricdimensions",
+          "logicalName": "vox_metricdimension",
+          "isHidden": false
+        },
+        "voxphrases_daily_": {
+          "entitySetName": "vox_phrasedailies",
+          "logicalName": "vox_phrasedaily",
+          "isHidden": false
+        },
+        "voxmetrics_15min_": {
+          "entitySetName": "vox_metricintervals",
+          "logicalName": "vox_metricinterval",
+          "isHidden": false
+        },
+        "voxsignals": {
+          "entitySetName": "vox_signals",
+          "logicalName": "vox_signal",
+          "isHidden": false
+        },
+        "tasks": {
+          "entitySetName": "tasks",
+          "logicalName": "task",
+          "isHidden": false
+        },
+        "systemusers": {
+          "entitySetName": "systemusers",
+          "logicalName": "systemuser",
+          "isHidden": false
+        },
+        "opportunities": {
+          "entitySetName": "opportunities",
+          "logicalName": "opportunity",
+          "isHidden": false
+        },
+        "transactioncurrencies": {
+          "entitySetName": "transactioncurrencies",
+          "logicalName": "transactioncurrency",
+          "isHidden": false
+        },
+        "vox_alertrules": {
+          "entitySetName": "vox_alertrules",
+          "logicalName": "vox_alertrule",
+          "isHidden": false
+        }
+      },
+      "environmentVariableName": ""
+    }
+  }
+}

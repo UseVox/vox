@@ -1,0 +1,10 @@
+[
+  { "name": "City", "path": "customer.address1_city", "slot": 1, "insights": true },
+  { "name": "Country", "path": "customer.address1_country", "slot": 2, "insights": true },
+  { "name": "Customer type", "path": "customer.@type", "slot": 3, "insights": true },
+  { "name": "Account", "path": "account.name", "slot": 4, "insights": false },
+  { "name": "Account industry", "path": "account.industrycode", "slot": 5, "insights": true },
+  { "name": "Account size (employees)", "path": "account.numberofemployees", "slot": 6, "insights": false },
+  { "name": "Case origin", "path": "case.caseorigincode", "slot": 7, "insights": true },
+  { "name": "Case type", "path": "case.casetypecode", "slot": 8, "insights": true }
+]

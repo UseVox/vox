@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Role id="{7697a7c6-4eeb-f111-84e7-70a8a532f35e}" name="Vox Viewer" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <IsCustomizable>1</IsCustomizable>
+  <IsAutoAssigned>0</IsAutoAssigned>
+  <Description>Vox: Vox Viewer</Description>
+  <RolePrivileges>
+    <RolePrivilege name="prvCreatevox_alertrule" level="Basic" />
+    <RolePrivilege name="prvWritevox_alertrule" level="Basic" />
+    <RolePrivilege name="prvReadvox_alertrule" level="Basic" />
+    <RolePrivilege name="prvAppendTovox_configuration" level="Global" />
+    <RolePrivilege name="prvAppendTovox_conversationinsight" level="Deep" />
+    <RolePrivilege name="prvAppendTovox_conversationtopic" level="Deep" />
+    <RolePrivilege name="prvAppendTovox_dimension" level="Global" />
+    <RolePrivilege name="prvAppendTovox_industrytemplate" level="Global" />
+    <RolePrivilege name="prvAppendTovox_insightcard" level="Global" />
+    <RolePrivilege name="prvAppendTovox_issue" level="Deep" />
+    <RolePrivilege name="prvAppendTovox_metricdaily" level="Global" />
+    <RolePrivilege name="prvAppendTovox_metricdimension" level="Global" />
+    <RolePrivilege name="prvAppendTovox_metricinterval" level="Global" />
+    <RolePrivilege name="prvAppendTovox_phrasedaily" level="Global" />
+    <RolePrivilege name="prvAppendTovox_segmentsnapshot" level="Global" />
+    <RolePrivilege name="prvAppendTovox_signal" level="Deep" />
+    <RolePrivilege name="prvAppendTovox_topic" level="Global" />
+    <RolePrivilege name="prvCreateSharePointData" level="Global" />
+    <RolePrivilege name="prvReadPluginAssembly" level="Global" />
+    <RolePrivilege name="prvReadPluginType" level="Global" />
+    <RolePrivilege name="prvReadSdkMessage" level="Global" />
+    <RolePrivilege name="prvReadSdkMessageProcessingStep" level="Global" />
+    <RolePrivilege name="prvReadSdkMessageProcessingStepImage" level="Global" />
+    <RolePrivilege name="prvReadSharePointData" level="Global" />
+    <RolePrivilege name="prvReadSharePointDocument" level="Global" />
+    <RolePrivilege name="prvReadvox_configuration" level="Global" />
+    <RolePrivilege name="prvReadvox_conversationinsight" level="Deep" />
+    <RolePrivilege name="prvReadvox_conversationtopic" level="Deep" />
+    <RolePrivilege name="prvReadvox_dimension" level="Global" />
+    <RolePrivilege name="prvReadvox_industrytemplate" level="Global" />
+    <RolePrivilege name="prvReadvox_insightcard" level="Global" />
+    <RolePrivilege name="prvReadvox_issue" level="Deep" />
+    <RolePrivilege name="prvReadvox_metricdaily" level="Global" />
+    <RolePrivilege name="prvReadvox_metricdimension" level="Global" />
+    <RolePrivilege name="prvReadvox_metricinterval" level="Global" />
+    <RolePrivilege name="prvReadvox_phrasedaily" level="Global" />
+    <RolePrivilege name="prvReadvox_segmentsnapshot" level="Global" />
+    <RolePrivilege name="prvReadvox_signal" level="Deep" />
+    <RolePrivilege name="prvReadvox_topic" level="Global" />
+    <RolePrivilege name="prvWriteSharePointData" level="Global" />
+  </RolePrivileges>
+</Role>

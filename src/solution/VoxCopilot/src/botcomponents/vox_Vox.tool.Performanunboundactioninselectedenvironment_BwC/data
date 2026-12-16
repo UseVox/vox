@@ -1,0 +1,35 @@
+kind: ConnectorTool
+authMode: Invoker
+connectionReference: vox_Vox.cr.shared_commondataserviceforapps.81bbeacc-9a9f-47e4-b9e6-e1526f0cb9b4
+connectorId: /providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps
+operationId: PerformUnboundActionWithOrganization
+toolInputs:
+  - name: organization
+    value:
+      kind: ValueReference
+      type: "{\"type\":\"string\"}"
+      defaultValue: "\"current\""
+
+  - name: actionName
+    value:
+      kind: ValueReference
+      type: "{\"type\":\"string\"}"
+      defaultValue: "\"vox_Ask\""
+
+  - name: item.Question
+    displayName: Question
+    description: The user's question in full, in plain English, including any time period, channel, topic, place or customer type they mention. If this is a follow-up, rewrite it as a standalone question using the earlier conversation.
+
+  - name: item.FiltersJson
+    displayName: FiltersJson
+    value:
+      kind: ValueReference
+      type: "{\"type\":\"string\"}"
+      defaultValue: "\"{}\""
+
+  - name: item.HistoryJson
+    displayName: HistoryJson
+    value:
+      kind: ValueReference
+      type: "{\"type\":\"string\"}"
+      defaultValue: "\"[]\""

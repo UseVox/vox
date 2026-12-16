@@ -1,0 +1,75 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ImportExportXml xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" OrganizationVersion="9.2.26101.177" OrganizationSchemaType="Full" CRMServerServiceabilityVersion="9.2.26104.00157">
+  <Entities />
+  <Roles />
+  <Workflows />
+  <FieldSecurityProfiles />
+  <Templates />
+  <EntityMaps />
+  <EntityRelationships />
+  <OrganizationSettings />
+  <optionsets />
+  <CustomControls />
+  <EntityDataProviders />
+  <AIModels>
+    <AIModel>
+      <msdyn_aimodelid>{3f109c90-9835-46a5-8acb-9e6b9185c9f1}</msdyn_aimodelid>
+      <msdyn_name>Vox Generic JSON</msdyn_name>
+      <msdyn_templateid>{edfdb190-3791-45d8-9a6c-8f90a37c278a}</msdyn_templateid>
+      <statecode>1</statecode>
+      <statuscode>1</statuscode>
+      <IsCustomizable>1</IsCustomizable>
+      <msdyn_activerunconfigurationid>{2d5e8b10-d565-4132-9a9f-45c2d984610f}</msdyn_activerunconfigurationid>
+      <AIConfigurations>
+        <AIConfiguration>
+          <msdyn_aiconfigurationid>{2d5e8b10-d565-4132-9a9f-45c2d984610f}</msdyn_aiconfigurationid>
+          <msdyn_customconfiguration>{"version":"GptDynamicPrompt-2","prompt":[{"type":"literal","text":"You are an AI component inside Vox, a customer-conversation analytics product. Follow the INSTRUCTIONS exactly and respond with a single JSON object only, matching any schema the instructions give. Do not add commentary.\n\nINSTRUCTIONS: "},{"type":"inputVariable","id":"VoxInstructions"},{"type":"literal","text":" \n\nINPUT: "},{"type":"inputVariable","id":"VoxInput"},{"type":"literal","text":" "}],"definitions":{"inputs":[{"id":"VoxInstructions","text":"VoxInstructions","type":"text","quickTestValue":"Classify the sentiment of the input as positive, neutral or negative. Return JSON {\"sentiment\": \"...\"}"},{"id":"VoxInput","text":"VoxInput","type":"text","quickTestValue":"Customer: I have been waiting three weeks for my refund and nobody calls me back. This is ridiculous."}],"formulas":[],"data":[],"output":{"formats":["text"]}},"modelParameters":{"modelType":"gpt-6-luna","gptParameters":{"temperature":1}},"settings":{"recordRetrievalLimit":30,"shouldPreserveRecordLinks":null,"runtime":null},"code":""}</msdyn_customconfiguration>
+          <msdyn_majoriterationnumber>1</msdyn_majoriterationnumber>
+          <msdyn_minoriterationnumber>0</msdyn_minoriterationnumber>
+          <msdyn_name>3f109c90-9835-46a5-8acb-9e6b9185c9f1_11/28/2026 6:09:25 PM</msdyn_name>
+          <msdyn_modelrundataspecification>H4sIAAAAAAAACpWRzQqDMBCEX6XsOZdC6cGb/RG8VFDxnmpsAzYJ7gqK+O5NakuLWmhvCzPz7WzSQ2JEHuj6xikTNUqtwFszCJVpKNaajookdeD1cJBoKt6d+E2AB8DAJ6rluSGBTs50GyqkusnJQnCemBoYRMZNvAKv5BUKBmlnnDOxXHWBgY0Z2+QLzSm/YHhRyNGz14pEu8DzZ5ZPsG395u44iu3mRR8sP2ro3+dabpGOi2cHlFJJvMaCo/ufaSp4qKunPIvbincEidvE5wEAAA==</msdyn_modelrundataspecification>
+          <msdyn_type>190690001</msdyn_type>
+          <msdyn_aimodelid>{3f109c90-9835-46a5-8acb-9e6b9185c9f1}</msdyn_aimodelid>
+          <msdyn_trainedmodelaiconfigurationpareid>{b98044d6-56eb-f111-84e7-70a8a532f35e}</msdyn_trainedmodelaiconfigurationpareid>
+          <statecode>2</statecode>
+          <statuscode>7</statuscode>
+          <IsCustomizable>1</IsCustomizable>
+          <msdyn_templateversion>1</msdyn_templateversion>
+        </AIConfiguration>
+        <AIConfiguration>
+          <msdyn_aiconfigurationid>{b98044d6-56eb-f111-84e7-70a8a532f35e}</msdyn_aiconfigurationid>
+          <msdyn_majoriterationnumber>1</msdyn_majoriterationnumber>
+          <msdyn_minoriterationnumber>0</msdyn_minoriterationnumber>
+          <msdyn_modeldata>21d7ee73-73b8-4ee0-8570-966a1fd46d05</msdyn_modeldata>
+          <msdyn_name>3f109c90-9835-46a5-8acb-9e6b9185c9f1_Training_11/28/2026 6:09:23 PM</msdyn_name>
+          <msdyn_modelrundataspecification>
+        {
+          "schemaVersion": 2,
+          "input": {},
+          "output": {}
+        }
+      </msdyn_modelrundataspecification>
+          <msdyn_type>190690000</msdyn_type>
+          <msdyn_aimodelid>{3f109c90-9835-46a5-8acb-9e6b9185c9f1}</msdyn_aimodelid>
+          <statecode>2</statecode>
+          <statuscode>6</statuscode>
+          <IsCustomizable>1</IsCustomizable>
+          <msdyn_templateversion>1</msdyn_templateversion>
+        </AIConfiguration>
+      </AIConfigurations>
+    </AIModel>
+  </AIModels>
+  <connectionreferences>
+    <connectionreference connectionreferencelogicalname="vox_Vox.cr.shared_commondataserviceforapps.81bbeacc-9a9f-47e4-b9e6-e1526f0cb9b4">
+      <connectionreferencedisplayname>vox_Vox.cr.shared_commondataserviceforapps.81bbeacc-9a9f-47e4-b9e6-e1526f0cb9b4</connectionreferencedisplayname>
+      <connectorid>/providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps</connectorid>
+      <iscustomizable>0</iscustomizable>
+      <promptingbehavior>0</promptingbehavior>
+      <statecode>0</statecode>
+      <statuscode>1</statuscode>
+    </connectionreference>
+  </connectionreferences>
+  <Languages>
+    <Language>1033</Language>
+  </Languages>
+</ImportExportXml>

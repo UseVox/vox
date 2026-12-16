@@ -1,0 +1,23 @@
+.leadership {background:white;color:#1b243b;border:1px solid #e4e7ef;border-radius:14px;overflow:hidden;font:14px/1.55 "Segoe UI",system-ui,sans-serif;max-width:1100px;margin:0 auto;width:100%;box-sizing:border-box;padding:0 3% 2%;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.leadership header {background:linear-gradient(112deg,#252350,#493096);color:#ece9ff;padding:24px 3.2%;margin:0 -3.2%;font-size:13px}
+.leadership header strong {font-size:20px;color:white;margin-right:7px}
+.leadership h2 {font-size:27px;margin:14px 0;color:white;letter-spacing:-.5px}
+.leadership h3 {font-size:17px;letter-spacing:-.2px;margin:20px 0 8px}
+.leadership .summary-stats {display:grid;grid-template-columns:repeat(4,1fr);gap:10px;color:#536078;padding:22px 0;border-bottom:1px solid #e6e9f1}
+.leadership .summary-stats b {display:block;font-size:26px;color:#202441}
+.leadership small,.leadership footer {font-size:12px;color:#59647c}
+.leadership .brief-topic {display:grid;grid-template-columns:22% 1fr;gap:12px;padding:11px 0;border-bottom:1px solid #e6e9f1}
+.leadership a {text-decoration:none;color:#5035d2;font-weight:600}
+.leadership a:hover {text-decoration:underline}
+.leadership .brief-signals {display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.leadership .brief-signals section {background:#f6f7fb;border-radius:10px;padding:15px;font-weight:600;min-width:0}
+.leadership .brief-signals section div {display:grid;grid-template-columns:1.6fr 1fr auto auto;gap:8px;align-items:center;margin-top:8px;font-weight:400;font-size:13px}
+.leadership .brief-signals i {display:block;height:7px;border-radius:5px;background:#e3e5f4}
+.leadership .brief-signals i i {background:#7057ea}
+.leadership .brief-signals section+section i i {background:#109686}
+.leadership .brief-signals small {min-width:38px;text-align:right}
+.leadership footer {padding-top:18px}
+.leadership footer div {margin-top:6px;font-weight:600}
+@media screen and (max-width:1050px){.leadership .brief-signals {grid-template-columns:1fr}}
+@media screen and (max-width:660px){.leadership .summary-stats {grid-template-columns:1fr 1fr}.leadership .brief-topic {grid-template-columns:1fr;gap:4px}.leadership h2 {font-size:22px}}
+@media print {body {margin:0!important}.leadership {border:0;padding:0;font-size:11px;print-color-adjust:exact}.leadership header {margin:0;border-bottom:2px solid #493096;background:white;color:#282556;padding:10px 0}.leadership header strong,.leadership h2 {color:#282556}.leadership h2 {font-size:21px;margin:4px 0}.leadership .summary-stats b {font-size:20px}.leadership .brief-signals section div,.leadership small,.leadership footer {font-size:10px}.leadership .brief-signals section {padding:9px}.leadership .brief-signals section div {grid-template-columns:1.8fr 1fr auto auto;gap:4px}}

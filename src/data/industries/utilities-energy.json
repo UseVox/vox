@@ -1,0 +1,51 @@
+{
+  "name": "Utilities & energy",
+  "description": "Energy, water and other utility suppliers.",
+  "topics": [
+    {
+      "name": "Bills & payments",
+      "description": "Bill amounts, direct debits, payment plans.",
+      "lenses": "Service"
+    },
+    {
+      "name": "Meter readings & smart meters",
+      "description": "Readings, estimated bills, smart meter installs and faults.",
+      "lenses": "Service,Product"
+    },
+    {
+      "name": "Tariffs & prices",
+      "description": "Price changes, tariffs, switching tariff.",
+      "lenses": "Marketing,Sales"
+    },
+    {
+      "name": "Moving home",
+      "description": "Moving in or out, change of tenancy.",
+      "lenses": "Service"
+    },
+    {
+      "name": "Supply problems",
+      "description": "Outages, low pressure, supply interruptions.",
+      "lenses": "Service"
+    },
+    {
+      "name": "Debt & affordability",
+      "description": "Arrears, hardship, payment difficulties.",
+      "lenses": "Service"
+    },
+    {
+      "name": "Switching & leaving",
+      "description": "Joining or leaving, switching supplier.",
+      "lenses": "Sales"
+    },
+    {
+      "name": "Account & online services",
+      "description": "Online account, app, details changes.",
+      "lenses": "Product"
+    },
+    {
+      "name": "Complaints about service",
+      "description": "Dissatisfaction with how a previous contact was handled.",
+      "lenses": "Service"
+    }
+  ]
+}

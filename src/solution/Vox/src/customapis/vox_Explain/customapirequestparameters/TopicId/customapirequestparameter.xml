@@ -1,0 +1,9 @@
+<customapirequestparameter uniquename="TopicId">
+  <displayname default="TopicId">
+    <label description="TopicId" languagecode="1033" />
+  </displayname>
+  <iscustomizable>1</iscustomizable>
+  <isoptional>0</isoptional>
+  <name>TopicId</name>
+  <type>10</type>
+</customapirequestparameter>

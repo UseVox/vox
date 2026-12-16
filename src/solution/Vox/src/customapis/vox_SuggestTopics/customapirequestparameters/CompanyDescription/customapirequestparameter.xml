@@ -1,0 +1,9 @@
+<customapirequestparameter uniquename="CompanyDescription">
+  <displayname default="CompanyDescription">
+    <label description="CompanyDescription" languagecode="1033" />
+  </displayname>
+  <iscustomizable>1</iscustomizable>
+  <isoptional>1</isoptional>
+  <name>CompanyDescription</name>
+  <type>10</type>
+</customapirequestparameter>

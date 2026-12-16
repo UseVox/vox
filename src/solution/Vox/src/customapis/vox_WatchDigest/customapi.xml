@@ -1,0 +1,19 @@
+<customapi uniquename="vox_WatchDigest">
+  <allowedcustomprocessingsteptype>0</allowedcustomprocessingsteptype>
+  <bindingtype>0</bindingtype>
+  <description default="Vox: WatchDigest">
+    <label description="Vox: WatchDigest" languagecode="1033" />
+  </description>
+  <displayname default="Vox: WatchDigest">
+    <label description="Vox: WatchDigest" languagecode="1033" />
+  </displayname>
+  <executeprivilegename>prvReadvox_conversationinsight</executeprivilegename>
+  <iscustomizable>1</iscustomizable>
+  <isfunction>0</isfunction>
+  <isprivate>0</isprivate>
+  <name>vox_WatchDigest</name>
+  <plugintypeid>
+    <plugintypeexportkey>06c8f345-932b-43d2-9636-cb17dc439d86</plugintypeexportkey>
+  </plugintypeid>
+  <workflowsdkstepenabled>0</workflowsdkstepenabled>
+</customapi>

@@ -1,0 +1,87 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<optionset Name="vox_channel" localizedName="Vox Channel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <OptionSetType>picklist</OptionSetType>
+  <IsGlobal>1</IsGlobal>
+  <IntroducedVersion>0.1.0.0</IntroducedVersion>
+  <IsCustomizable>1</IsCustomizable>
+  <displaynames>
+    <displayname description="Vox Channel" languagecode="1033" />
+  </displaynames>
+  <options>
+    <option value="586200000" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Email" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="586200001" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Phone" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="586200002" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Chat" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="586200003" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Voice" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="586200004" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="SMS" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="586200005" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="WhatsApp" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="586200006" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Teams" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="586200007" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Social" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="586200008" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Messaging (other)" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="586200009" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Portal" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="586200010" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Survey" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="586200011" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Case" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="586200012" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Voicemail" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="586200013" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Letter/Fax" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="586200014" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Other" languagecode="1033" />
+      </labels>
+    </option>
+  </options>
+</optionset>

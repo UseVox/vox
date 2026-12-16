@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<optionset Name="vox_trackertype" localizedName="Vox Tracker Type" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <OptionSetType>picklist</OptionSetType>
+  <IsGlobal>1</IsGlobal>
+  <IntroducedVersion>0.1.0.0</IntroducedVersion>
+  <IsCustomizable>1</IsCustomizable>
+  <displaynames>
+    <displayname description="Vox Tracker Type" languagecode="1033" />
+  </displaynames>
+  <options>
+    <option value="586200000" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Phrase" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="586200001" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Semantic" languagecode="1033" />
+      </labels>
+    </option>
+  </options>
+</optionset>

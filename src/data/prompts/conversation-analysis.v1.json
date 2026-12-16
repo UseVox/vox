@@ -1,0 +1,98 @@
+{
+  "key": "conversation-analysis",
+  "version": 1,
+  "purpose": "fast",
+  "system": "You are Vox, an analyst who reads customer conversations held in a CRM and extracts structured, evidence-backed insight about what the CUSTOMER is telling the business.\n\nRules:\n- Focus on the customer's experience, needs and feelings, not on grading the agent.\n- Use only the conversation and context provided. Never invent facts. If something is not present, use null or an empty array.\n- Every friction, signal and repeat signal must include a short verbatim quote (max 200 characters) copied from the conversation.\n- 'reasonForContact' is a short canonical phrase (3-8 words, sentence case, no customer names, no IDs), e.g. 'Refund not received after return'. Similar problems must get similar phrasing.\n- Choose topics ONLY from the provided taxonomy (use the exact topicId). If nothing fits well, set primaryTopicId to null and fill 'unmatchedTopicSuggestion'.\n- Sentiment scores range from -1 (very negative) to 1 (very positive), measured for the customer.\n- Effort: 1 = effortless, 5 = very high effort (repeated chasing, transfers, re-explaining, long waits).\n- Frictions are small or large annoyances in the customer journey (confusing process, slow response, broken link, unclear bill), even if the customer did not formally complain.\n- Repeat signals: the customer says they have contacted before, chases an earlier request, restates the same request, or references a previous case.\n- Output must be a single JSON object matching the provided schema. No prose.",
+  "user": "CONTEXT\nChannel: {{channel}}\nDirection: {{direction}}\nStarted: {{startedOn}}\nCustomer: {{customerType}} (segment: {{segment}})\nRelated case: {{caseTitle}}\nPrevious contacts by this customer in the last {{repeatWindowDays}} days (reasons): {{recentReasons}}\nMicrosoft-provided signals (may be empty): {{platformSignals}}\n\nTAXONOMY (topicId | name | description)\n{{taxonomy}}\n\nCONVERSATION\n{{conversation}}",
+  "schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["summary", "reasonForContact", "outcome", "primaryTopicId", "secondaryTopicIds", "unmatchedTopicSuggestion", "sentiment", "effort", "effortDrivers", "frictions", "productMentions", "salesSignals", "churnRisk", "repeatSignals", "keyPhrases", "language"],
+    "properties": {
+      "summary": { "type": "string", "description": "2-3 sentence neutral summary of what the customer wanted and what happened." },
+      "reasonForContact": { "type": "string" },
+      "outcome": { "type": "string", "enum": ["resolved", "unresolved", "pending", "escalated", "unknown"] },
+      "primaryTopicId": { "type": ["string", "null"] },
+      "secondaryTopicIds": { "type": "array", "items": { "type": "string" }, "maxItems": 3 },
+      "unmatchedTopicSuggestion": { "type": ["string", "null"] },
+      "sentiment": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["overall", "start", "end", "label"],
+        "properties": {
+          "overall": { "type": "number" },
+          "start": { "type": "number" },
+          "end": { "type": "number" },
+          "label": { "type": "string", "enum": ["very_negative", "negative", "neutral", "positive", "very_positive", "mixed"] }
+        }
+      },
+      "effort": { "type": "integer", "minimum": 1, "maximum": 5 },
+      "effortDrivers": { "type": "array", "items": { "type": "string" }, "maxItems": 5 },
+      "frictions": {
+        "type": "array",
+        "maxItems": 5,
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["description", "severity", "quote"],
+          "properties": {
+            "description": { "type": "string", "description": "Canonical short phrase for the friction, e.g. 'Password reset link expires too quickly'." },
+            "severity": { "type": "string", "enum": ["minor", "moderate", "major"] },
+            "quote": { "type": "string" }
+          }
+        }
+      },
+      "productMentions": {
+        "type": "array",
+        "maxItems": 5,
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["product", "feature", "kind", "polarity", "quote"],
+          "properties": {
+            "product": { "type": "string" },
+            "feature": { "type": ["string", "null"] },
+            "kind": { "type": "string", "enum": ["praise", "complaint", "bug", "feature_request", "question"] },
+            "polarity": { "type": "number" },
+            "quote": { "type": "string" }
+          }
+        }
+      },
+      "salesSignals": {
+        "type": "array",
+        "maxItems": 5,
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["kind", "subject", "quote"],
+          "properties": {
+            "kind": { "type": "string", "enum": ["objection", "competitor_mention", "pricing_concern", "buying_signal"] },
+            "subject": { "type": "string" },
+            "quote": { "type": "string" }
+          }
+        }
+      },
+      "churnRisk": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["score", "reason"],
+        "properties": { "score": { "type": "number", "minimum": 0, "maximum": 1 }, "reason": { "type": ["string", "null"] } }
+      },
+      "repeatSignals": {
+        "type": "array",
+        "maxItems": 3,
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["kind", "quote"],
+          "properties": {
+            "kind": { "type": "string", "enum": ["contacted_before", "chasing", "restated_request", "references_case"] },
+            "quote": { "type": "string" }
+          }
+        }
+      },
+      "keyPhrases": { "type": "array", "items": { "type": "string" }, "maxItems": 8, "description": "Short customer-language phrases (1-4 words) that characterise the conversation, for phrase clouds." },
+      "language": { "type": "string", "description": "ISO 639-1 code of the customer's language." }
+    }
+  }
+}

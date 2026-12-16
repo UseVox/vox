@@ -1,0 +1,8 @@
+<customapiresponseproperty uniquename="Captured">
+  <displayname default="Captured">
+    <label description="Captured" languagecode="1033" />
+  </displayname>
+  <iscustomizable>1</iscustomizable>
+  <name>Captured</name>
+  <type>7</type>
+</customapiresponseproperty>

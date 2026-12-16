@@ -1,0 +1,11 @@
+<botcomponent schemaname="vox_Vox.tool.Performanunboundactioninselectedenvironment_BwC">
+  <componenttype>9</componenttype>
+  <description>Answers any question about what customers are telling the business (topics, trends, complaints, sentiment, repeat contacts, locations, products, competitors, prices) using Vox's analysis of Dynamics 365 conversations. Pass the user's full question.</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Ask Vox</name>
+  <parentbotid>
+    <schemaname>vox_Vox</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

@@ -1,0 +1,46 @@
+{
+  "name": "Travel & hospitality",
+  "description": "Airlines, hotels, tour operators and travel agents.",
+  "topics": [
+    {
+      "name": "Bookings & changes",
+      "description": "New bookings, amendments, name changes.",
+      "lenses": "Sales,Service"
+    },
+    {
+      "name": "Cancellations & refunds",
+      "description": "Cancelling, refund status, vouchers.",
+      "lenses": "Service"
+    },
+    {
+      "name": "Delays & disruption",
+      "description": "Delays, cancellations by us, rebooking.",
+      "lenses": "Service"
+    },
+    {
+      "name": "Baggage & special assistance",
+      "description": "Lost or damaged baggage, assistance requests.",
+      "lenses": "Service"
+    },
+    {
+      "name": "Prices & payments",
+      "description": "Price questions, payment problems, fees.",
+      "lenses": "Sales,Marketing"
+    },
+    {
+      "name": "Loyalty programme",
+      "description": "Points, status, rewards.",
+      "lenses": "Marketing"
+    },
+    {
+      "name": "Experience & feedback",
+      "description": "Quality of stay or journey, staff, facilities.",
+      "lenses": "Product,Marketing"
+    },
+    {
+      "name": "Complaints about service",
+      "description": "Dissatisfaction with how a previous contact was handled.",
+      "lenses": "Service"
+    }
+  ]
+}

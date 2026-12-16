@@ -1,0 +1,59 @@
+{
+  "name": "vox_SuggestTopics",
+  "title": "vox_SuggestTopics",
+  "type": "Microsoft.PowerApps/dataverseOperation",
+  "properties": {
+    "displayName": "vox_SuggestTopics",
+    "swagger": {
+      "swagger": "2.0",
+      "info": {
+        "title": "vox_SuggestTopics",
+        "version": "1.0"
+      },
+      "basePath": "/api/data/v9.2",
+      "paths": {
+        "/vox_SuggestTopics": {
+          "post": {
+            "operationId": "vox_SuggestTopics",
+            "parameters": [
+              {
+                "name": "Industry",
+                "in": "body",
+                "required": false,
+                "type": "string",
+                "x-ms-dataverse-type": "StringType",
+                "x-ms-csdl-type": "Edm.String"
+              },
+              {
+                "name": "CompanyDescription",
+                "in": "body",
+                "required": false,
+                "type": "string",
+                "x-ms-dataverse-type": "StringType",
+                "x-ms-csdl-type": "Edm.String"
+              },
+              {
+                "name": "TemplateJson",
+                "in": "body",
+                "required": false,
+                "type": "string",
+                "x-ms-dataverse-type": "StringType",
+                "x-ms-csdl-type": "Edm.String"
+              }
+            ],
+            "responses": {
+              "200": {
+                "description": "Success",
+                "schema": {
+                  "type": "object",
+                  "x-ms-dataverse-type": "LookupType",
+                  "x-ms-csdl-type": "mscrm.vox_SuggestTopicsResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

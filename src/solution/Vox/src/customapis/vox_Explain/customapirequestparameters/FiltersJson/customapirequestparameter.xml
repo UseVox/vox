@@ -1,0 +1,9 @@
+<customapirequestparameter uniquename="FiltersJson">
+  <displayname default="FiltersJson">
+    <label description="FiltersJson" languagecode="1033" />
+  </displayname>
+  <iscustomizable>1</iscustomizable>
+  <isoptional>1</isoptional>
+  <name>FiltersJson</name>
+  <type>10</type>
+</customapirequestparameter>

@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PluginAssembly FullName="Vox.Plugins, Version=1.0.0.0, Culture=neutral, PublicKeyToken=1523099ac0af7b79" PluginAssemblyId="53391561-2aeb-f111-84e7-70a8a532f35e" CustomizationLevel="1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Description>Vox: capture and AI analysis of customer conversations</Description>
+  <IsolationMode>2</IsolationMode>
+  <SourceType>0</SourceType>
+  <IntroducedVersion>0.1.0.0</IntroducedVersion>
+  <FileName>/PluginAssemblies/VoxPlugins-53391561-2AEB-F111-84E7-70A8A532F35E/VoxPlugins.dll</FileName>
+  <PluginTypes>
+    <PluginType AssemblyQualifiedName="Vox.Plugins.Steps.AnalyseInsight, Vox.Plugins, Version=1.0.0.0, Culture=neutral, PublicKeyToken=1523099ac0af7b79" PluginTypeId="57391561-2aeb-f111-84e7-70a8a532f35e" Name="Vox.Plugins.Steps.AnalyseInsight">
+      <FriendlyName>AnalyseInsight</FriendlyName>
+    </PluginType>
+    <PluginType AssemblyQualifiedName="Vox.Plugins.Steps.AskApi, Vox.Plugins, Version=1.0.0.0, Culture=neutral, PublicKeyToken=1523099ac0af7b79" PluginTypeId="778861c5-37eb-f111-84e7-70a8a532f35e" Name="Vox.Plugins.Steps.AskApi">
+      <FriendlyName>AskApi</FriendlyName>
+    </PluginType>
+    <PluginType AssemblyQualifiedName="Vox.Plugins.Steps.WatchDigestApi, Vox.Plugins, Version=1.0.0.0, Culture=neutral, PublicKeyToken=1523099ac0af7b79" PluginTypeId="06c8f345-932b-43d2-9636-cb17dc439d86" Name="Vox.Plugins.Steps.WatchDigestApi">
+      <FriendlyName>WatchDigestApi</FriendlyName>
+    </PluginType>
+    <PluginType AssemblyQualifiedName="Vox.Plugins.Steps.BackfillPageApi, Vox.Plugins, Version=1.0.0.0, Culture=neutral, PublicKeyToken=1523099ac0af7b79" PluginTypeId="a5ae8030-38eb-f111-84e7-70a8a532f35e" Name="Vox.Plugins.Steps.BackfillPageApi">
+      <FriendlyName>BackfillPageApi</FriendlyName>
+    </PluginType>
+    <PluginType AssemblyQualifiedName="Vox.Plugins.Steps.CaptureActivity, Vox.Plugins, Version=1.0.0.0, Culture=neutral, PublicKeyToken=1523099ac0af7b79" PluginTypeId="56391561-2aeb-f111-84e7-70a8a532f35e" Name="Vox.Plugins.Steps.CaptureActivity">
+      <FriendlyName>CaptureActivity</FriendlyName>
+    </PluginType>
+    <PluginType AssemblyQualifiedName="Vox.Plugins.Steps.CaptureBatchApi, Vox.Plugins, Version=1.0.0.0, Culture=neutral, PublicKeyToken=1523099ac0af7b79" PluginTypeId="dc704622-2beb-f111-84e7-70a8a532f35e" Name="Vox.Plugins.Steps.CaptureBatchApi">
+      <FriendlyName>CaptureBatchApi</FriendlyName>
+    </PluginType>
+    <PluginType AssemblyQualifiedName="Vox.Plugins.Steps.DiscoverApi, Vox.Plugins, Version=1.0.0.0, Culture=neutral, PublicKeyToken=1523099ac0af7b79" PluginTypeId="59255acb-37eb-f111-84e7-70a8a532f35e" Name="Vox.Plugins.Steps.DiscoverApi">
+      <FriendlyName>DiscoverApi</FriendlyName>
+    </PluginType>
+    <PluginType AssemblyQualifiedName="Vox.Plugins.Steps.ExplainApi, Vox.Plugins, Version=1.0.0.0, Culture=neutral, PublicKeyToken=1523099ac0af7b79" PluginTypeId="a18861c5-37eb-f111-84e7-70a8a532f35e" Name="Vox.Plugins.Steps.ExplainApi">
+      <FriendlyName>ExplainApi</FriendlyName>
+    </PluginType>
+    <PluginType AssemblyQualifiedName="Vox.Plugins.Steps.RefreshRollupsApi, Vox.Plugins, Version=1.0.0.0, Culture=neutral, PublicKeyToken=1523099ac0af7b79" PluginTypeId="207fc24e-40eb-f111-84e7-70a8a532f35e" Name="Vox.Plugins.Steps.RefreshRollupsApi">
+      <FriendlyName>RefreshRollupsApi</FriendlyName>
+    </PluginType>
+    <PluginType AssemblyQualifiedName="Vox.Plugins.Steps.SuggestTopicsApi, Vox.Plugins, Version=1.0.0.0, Culture=neutral, PublicKeyToken=1523099ac0af7b79" PluginTypeId="a6255acb-37eb-f111-84e7-70a8a532f35e" Name="Vox.Plugins.Steps.SuggestTopicsApi">
+      <FriendlyName>SuggestTopicsApi</FriendlyName>
+    </PluginType>
+    <PluginType AssemblyQualifiedName="Vox.Plugins.Steps.SyncCaptureStepsApi, Vox.Plugins, Version=1.0.0.0, Culture=neutral, PublicKeyToken=1523099ac0af7b79" PluginTypeId="aafd59d1-37eb-f111-84e7-70a8a532f35e" Name="Vox.Plugins.Steps.SyncCaptureStepsApi">
+      <FriendlyName>SyncCaptureStepsApi</FriendlyName>
+    </PluginType>
+    <PluginType AssemblyQualifiedName="Vox.Plugins.Steps.TestModelApi, Vox.Plugins, Version=1.0.0.0, Culture=neutral, PublicKeyToken=1523099ac0af7b79" PluginTypeId="76255acb-37eb-f111-84e7-70a8a532f35e" Name="Vox.Plugins.Steps.TestModelApi">
+      <FriendlyName>TestModelApi</FriendlyName>
+    </PluginType>
+  </PluginTypes>
+</PluginAssembly>

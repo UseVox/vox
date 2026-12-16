@@ -1,0 +1,19 @@
+<customapi uniquename="vox_Discover">
+  <allowedcustomprocessingsteptype>0</allowedcustomprocessingsteptype>
+  <bindingtype>0</bindingtype>
+  <description default="Vox: Discover sources">
+    <label description="Vox: Discover sources" languagecode="1033" />
+  </description>
+  <displayname default="Vox: Discover sources">
+    <label description="Vox: Discover sources" languagecode="1033" />
+  </displayname>
+  <executeprivilegename>prvWritevox_configuration</executeprivilegename>
+  <iscustomizable>1</iscustomizable>
+  <isfunction>0</isfunction>
+  <isprivate>0</isprivate>
+  <name>vox_Discover</name>
+  <plugintypeid>
+    <plugintypeexportkey>59255acb-37eb-f111-84e7-70a8a532f35e</plugintypeexportkey>
+  </plugintypeid>
+  <workflowsdkstepenabled>0</workflowsdkstepenabled>
+</customapi>
