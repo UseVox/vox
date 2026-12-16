@@ -94,7 +94,7 @@ export function Ask() {
     <div className={s.wrap}>
       <PageHeader
         title="Ask Vox"
-        subtitle={`Ask anything about what customers are telling you. Answers use ${rangeLabel.toLowerCase()}${activeCount ? ` and ${activeCount} active filter${activeCount > 1 ? "s" : ""}` : ""}, and only conversations you can access.`}
+        subtitle={import.meta.env.MODE==="demo" ? `Try a suggested question or ask about billing, renewals or product requests. Sample answers use your filters for the ${rangeLabel.toLowerCase()}.` : `Ask anything about what customers are telling you. Answers use ${rangeLabel.toLowerCase()}${activeCount ? ` and ${activeCount} active filter${activeCount > 1 ? "s" : ""}` : ""}, and only conversations you can access.`}
       >
         {turns.length > 0 && <Button appearance="subtle" icon={<Delete20Regular />} disabled={busy} onClick={() => setTurns([])}>New conversation</Button>}
       </PageHeader>
@@ -129,7 +129,7 @@ export function Ask() {
                 </div>
               )}
               <Text size={100} className={ui.muted}>
-                Based on {t.result.scope.conversations} conversations · {t.result.scope.description} · {(t.result.elapsedMs / 1000).toFixed(1)}s
+                Based on {t.result.scope.conversations} conversations · {t.result.scope.description}{import.meta.env.MODE !== "demo" && ` · ${(t.result.elapsedMs / 1000).toFixed(1)}s`}
               </Text>
               {i === turns.length - 1 && t.result.followUps.length > 0 && (
                 <div className={s.chips}>

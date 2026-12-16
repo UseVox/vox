@@ -6,6 +6,8 @@
 *.local
 node_modules/
 dist/
+dist-demo/
+__pycache__/
 obj/
 bin/
 out/

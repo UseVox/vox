@@ -22,7 +22,7 @@ export function TaskButton(props: Props) {
 
 function TaskEditor({subject, goal, note, route, close}:Props & {close:()=>void}) {
   const ctx = useHostContext();
-  const url = import.meta.env.MODE==="demo" && route ? buildShareUrl({environmentId:"preview",appId:"vox",route}) : ctx && route && buildShareUrl({
+  const url = import.meta.env.MODE==="demo" && route ? window.location.origin+"/#"+route : ctx && route && buildShareUrl({
     environmentId:ctx.app.environmentId, appId:ctx.app.appId, tenantId:ctx.user.tenantId,
     route,
   });

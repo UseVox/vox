@@ -46,7 +46,7 @@ export function ExplainPanel({ kind, topicId, filtersJson, title }: { kind: "top
             </div>
           ))}
           <Text size={100} className={s.meta}>
-            AI-generated from {data.basedOn} recent conversations · {new Date(data.generatedOn).toLocaleString()}
+            {import.meta.env.MODE==="demo"?"Sample explanation from":"AI-generated from"} {data.basedOn} recent conversations · {new Date(data.generatedOn).toLocaleString()}
           </Text>
         </>
       )}

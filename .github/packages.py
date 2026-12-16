@@ -57,7 +57,9 @@ def notes(tag):
 
 In [Power Apps](https://make.powerapps.com/), select your Dynamics 365 environment and choose **Solutions → Import solution**. Upload each ZIP separately without extracting it.
 
-[Set up Vox]({docs}/install.md) · [Connect Foundry]({docs}/foundry.md)"""
+[Installation guide]({docs}/install.md) · [Connect Foundry]({docs}/foundry.md)
+
+[Website](https://usevox.io/) · [Try the demo](https://demo.usevox.io/) · [User guide](https://usevox.io/guide/)"""
 
 
 def sync(tag, assets, draft):

@@ -2,9 +2,11 @@
 
 Vox shows which customers are still waiting for an answer, which deals are affected and which product issues keep coming up. Open a finding to read the conversation behind it or assign a follow-up in Dynamics 365.
 
-**[Download Vox for Power Apps](https://github.com/UseVox/vox/raw/refs/heads/main/Vox_managed.zip)**
+[Website](https://usevox.io/) · [Try the demo](https://demo.usevox.io/) · [User guide](https://usevox.io/guide/)
 
 ## Install Vox
+
+For a standard installation, download **[Vox_managed.zip](https://github.com/UseVox/vox/releases/latest/download/Vox_managed.zip)**. [Compare the four packages](https://usevox.io/guide/packages/) if you want to customise Vox or use Copilot Studio.
 
 Before you start, ask your administrator to [enable Power Apps code apps](docs/install.md#before-you-start) and have your [Foundry connection details](docs/foundry.md) ready.
 

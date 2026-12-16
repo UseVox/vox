@@ -26,7 +26,12 @@ body { font-family: "Segoe UI", "Segoe UI Web (West European)", -apple-system, B
 .workspace .fui-Card[role=link]:hover {border-color:#a89bf5}
 .workspace table {font-variant-numeric:tabular-nums}
 .workspace main th {background:#f7f8fb}
-.demo {font-size:12px;font-weight:600;color:var(--violet);margin:0 auto 6px;max-width:1480px}
+.demo {display:flex;align-items:center;flex-wrap:wrap;gap:6px 14px;padding-bottom:6px}
+.demo span {margin-right:auto}
+@media(max-width:480px){.demo{column-gap:8px}}
+.demo a,.demo button {border:none;color:inherit;background:transparent;font:inherit;padding:0;text-decoration:none;cursor:pointer}
+.demo a:hover,.demo button:hover {text-decoration:underline}
+.demo {font-size:clamp(11px, 2.5vw, 12px);font-weight:600;color:var(--violet);margin:0 auto 6px;max-width:1480px}
 @media(max-width:960px){
 .workspace {grid-template-columns:minmax(0,1fr);position:relative}
 .brand {display:none}

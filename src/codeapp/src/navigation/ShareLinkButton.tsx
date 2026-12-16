@@ -32,7 +32,7 @@ export function ShareLinkButton() {
             tenantId: ctx.user.tenantId,
             route: location.pathname + location.search,
           })
-        : "",
+        : import.meta.env.MODE === "demo" ? window.location.origin + "/#" + location.pathname + location.search : "",
     [ctx, location.pathname, location.search],
   );
 
@@ -56,7 +56,7 @@ export function ShareLinkButton() {
   return (
     <Popover trapFocus positioning="below-end" onOpenChange={(_, d) => d.open && setTimeout(() => inputRef.current?.select(), 0)}>
       <PopoverTrigger disableButtonEnhancement>
-        <Button appearance="subtle" icon={<Link24Regular />} disabled={!ctx}>
+        <Button appearance="subtle" icon={<Link24Regular />} disabled={!url}>
           Share
         </Button>
       </PopoverTrigger>

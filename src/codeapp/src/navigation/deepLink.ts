@@ -127,8 +127,9 @@ export function taskEvidence(description:string) {
   const [raw] = description.slice(start+marker.length).split(/\s/);
   try {
     const link = new URL(raw);
-    if (link.origin !== PLAY_HOST || !link.pathname.startsWith("/play/e/")) return;
-    const p = link.searchParams.get("p");
+    const local = import.meta.env.MODE==="demo" && link.origin===window.location.origin && link.pathname==="/";
+    if (!local && (link.origin !== PLAY_HOST || !link.pathname.startsWith("/play/e/"))) return;
+    const p = local ? link.hash.slice(1) : link.searchParams.get("p");
     if (!p) return;
     const [path] = p.split("?");
     if (path !== "/" && path !== "/priorities" && !(path.startsWith("/conversations/") && GUID_RE.test(path.slice("/conversations/".length)))) return;

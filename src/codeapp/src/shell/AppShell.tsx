@@ -50,7 +50,7 @@ export function AppShell() {
           })}
         </section>)}
       </nav>
-      <main key={pathname}>{import.meta.env.MODE === "demo" && <div className="demo">Preview · Synthetic data</div>}<Outlet /></main>
+      <main key={pathname}>{import.meta.env.MODE === "demo" && <div className="demo"><span>Sample data · Simulated AI</span><a href="https://usevox.io/guide/" target="_blank" rel="noopener">User guide ↗</a><button title="Discard changes and start over" onClick={() => { window.location.hash = "/"; window.location.reload() }}>Reset demo</button></div>}<Outlet /></main>
     </div>
   );
 }

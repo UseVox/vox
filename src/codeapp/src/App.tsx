@@ -40,7 +40,7 @@ export default function App() {
     <FluentProvider theme={{ ...webLightTheme, colorBrandBackground: "#5c42e9", colorBrandBackgroundHover: "#4933c8", colorBrandForeground1: "#533ad9", colorBrandStroke1: "#6045ef", colorBrandBackground2: "#f0eeff", colorNeutralForeground1: "#192039", colorNeutralForeground3: "#626d83" }} style={{ height: "100%" }}>
       <QueryClientProvider client={queryClient}>
         <HostContextProvider>
-          {/* Hash routing: the Code App host cannot rewrite paths (see docs/architecture-and-plan.md §7.1). */}
+          {/* Hash routing: the Code App host cannot rewrite paths. */}
           <HashRouter>
             <DeepLinkBootstrap />
             <Suspense fallback={<Loading label="Loading…" />}>

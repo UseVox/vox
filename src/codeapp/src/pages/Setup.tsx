@@ -257,21 +257,21 @@ export function Setup() {
               </MessageBar>
             )}
             {provider === "foundry" && (<>
-            <Field label="Resource endpoint" validationMessage={endpoint && !origin ? "Use the HTTPS Azure resource root without a project or API path." : undefined} hint="Vox calls the deployment directly for analysis, explanations and Ask Vox. No agent ID is needed.">
-              <Input value={endpoint} onChange={(_, d) => { setTest(undefined); setApiKey(""); setEndpoint(d.value); }} placeholder="https://<resource>.cognitiveservices.azure.com" />
+            <Field label="Resource endpoint" validationMessage={endpoint && !origin ? "Use the HTTPS Azure resource root without a project or API path." : undefined} hint={import.meta.env.MODE==="demo"?"This example uses a simulated model. No credentials are needed.":"Vox calls the deployment directly for analysis, explanations and Ask Vox. No agent ID is needed."}>
+              <Input readOnly={import.meta.env.MODE === "demo"} value={endpoint} onChange={(_, d) => { setTest(undefined); setApiKey(""); setEndpoint(d.value); }} placeholder="https://<resource>.cognitiveservices.azure.com" />
             </Field>
             <Field label="Deployment name" hint="Use the deployment name for a model supporting JSON output and minimal and low reasoning effort, such as gpt-5-mini.">
-              <Input value={deployment} onChange={(_, d) => { setTest(undefined); setDeployment(d.value); }} placeholder="vox-fast" />
+              <Input readOnly={import.meta.env.MODE === "demo"} value={deployment} onChange={(_, d) => { setTest(undefined); setDeployment(d.value); }} placeholder="vox-fast" />
             </Field>
             <Field label="Authentication">
               <RadioGroup layout="horizontal" value={authMode} onChange={(_, d) => { setTest(undefined); setAuthMode(d.value); }}>
-                <Radio value="apikey" label="API key" />
+                <Radio disabled={import.meta.env.MODE === "demo"} value="apikey" label="API key" />
                 <Radio value="managedidentity" label="Managed identity (recommended for production)" />
               </RadioGroup>
             </Field>
             {authMode === "apikey" && (
               <Field label="API key" hint={reuseKey ? "A key is already stored. Leave blank to keep it." : "Stored in a column-secured field; never shown again."}>
-                <Input type="password" value={apiKey} onChange={(_, d) => { setTest(undefined); setApiKey(d.value); }} />
+                <Input type="password" readOnly={import.meta.env.MODE === "demo"} value={apiKey} onChange={(_, d) => { setTest(undefined); setApiKey(d.value); }} />
               </Field>
             )}
             </>)}
